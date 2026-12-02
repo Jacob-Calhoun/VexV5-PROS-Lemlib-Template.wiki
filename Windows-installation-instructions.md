@@ -1,4 +1,4 @@
-## Installing VSCode
+# Installing VSCode
 1. Make a Github account
 2. Follow [this link](https://code.visualstudio.com/download) for download options
 3. Install the setup program for you
@@ -6,7 +6,7 @@
 5. Once installed, open it and click "sign in through Github"
 6. Sign in with your Github information
 
-## Installing git
+# Installing git
 1. Follow [this link](https://git-scm.com/install/windows) for download options
 2. Install the setup program for you
 3. Open the setup program and install git
@@ -19,11 +19,11 @@
    -If it returns something, then you're all set!
    -If you get nothing in return, troubleshoot through the community and ensure you followed the steps.
 
-## Installing the template for your own repo
+# Installing the template for your own repo
 >[!CAUTION]
 >These steps are from Windows installation, MacOS users may need to adapt some names for Mac apps.
 
-### Method 1: Installing the .zip folder and making your own repo
+## Method 1: Installing the .zip folder and making your own repo
 1. Make a github account
 2. Go to "My repositories"
 3. Click "Create"
@@ -47,7 +47,7 @@
 21. Type `git branch -M main` and hit enter
 22. Type `git push -u origin main --force` and hit enter
 
-### Method 2: Cloning the repo and changing the origin to your repo
+## Method 2: Cloning the repo and changing the origin to your repo
 1. Make a github account
 2. Go to "My repositories"
 3. Click "Create"
@@ -78,18 +78,18 @@
 25. Type `git branch -M main` and hit enter
 26. Type `git push -u origin main --force` and hit enter
 
-## Installing required/desired extensions:
+# Installing required/desired extensions:
 1. Looking at the sidebar of VSCode, select the square of 4 blocks labeled "extensions"
 2. Search for the following listed extensions
-### Required:
+## Required:
 1. Lemlib Extension Pack
-### Desired:
+## Desired:
 1. Better C++ Syntax
 2. Clangd
 3. Symbolizer for VEX V5
 4. Material Icon Theme
 
-## Installing the required PROS CLI & Toolchain
+# Installing the required PROS CLI & Toolchain
 1. Please follow [this link for installing on Windows](https://pros.cs.purdue.edu/v5/getting-started/windows.html) or [this link for installing for MacOS](https://pros.cs.purdue.edu/v5/getting-started/macos.html) to be given the directions on what to do
 2. Open terminal once more and run `pros build-compile-commands`
 3. Once those directions are followed, please close the folder and then VSCode itself
