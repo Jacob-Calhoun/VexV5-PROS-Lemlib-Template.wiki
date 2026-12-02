@@ -1,7 +1,4 @@
 ## Installing VSCode
->[!CAUTION]
->These steps are from Windows installation, MacOS users may need to adapt some names for Mac apps.
-
 1. Make a Github account
 2. Follow [this link](https://code.visualstudio.com/download) for download options
 3. Install the setup program for you
@@ -10,9 +7,6 @@
 6. Sign in with your Github information
 
 ## Installing git
->[!CAUTION]
->These steps are from Windows installation, MacOS users may need to adapt some names for Mac apps.
-
 1. Follow [this link](https://git-scm.com/install/windows) for download options
 2. Install the setup program for you
 3. Open the setup program and install git
