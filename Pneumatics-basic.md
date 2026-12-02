@@ -1,6 +1,3 @@
-## Pneumatics
-This section will focus on pneumatics and what you can do with them, extras may be located in the [extra stuff section](#extra-stuff)
-
 ### Define your pneumatics
 Similar to earlier, we're now going to define our pneumatic parts. Navigate back to `globals.hpp` and find the motors lines similar to\
 `extern pros::adi::Pneumatics Pneumatic1;`\

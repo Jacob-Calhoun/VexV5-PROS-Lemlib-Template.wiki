@@ -1,6 +1,3 @@
-# Functions you can use
-This section will talk about extra functions at your disposal within the template and how to use them.
-
 ## Drivetrain speed modifier function
 Has your team or driver ever needed to be fast but then slow down for moments to get accurate placement? Maybe even vice versa and you only want to be fast at certain times? Built into your drivetrain is a speed modifier function!
 **Note: This feature is for holding a button, currently it doesn't support a toggle system.**\

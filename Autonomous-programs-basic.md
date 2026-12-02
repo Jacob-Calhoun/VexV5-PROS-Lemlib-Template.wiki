@@ -1,7 +1,3 @@
-# Autonomous programs
-In this section, you'll learn about the auton selector and making autonomous programs.\
-**Note: It is highly recommended that you first code a full and working driver control system for your robot before moving to autonomous.**
-
 ## Defining autonomous sensors
 For a robot to do an autonomous program, you'll need the following 3 sensors:
 1. An IMU

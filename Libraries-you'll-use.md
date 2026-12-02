@@ -1,6 +1,3 @@
-# Libraries you'll use
-This section has a bank of the libraries you'll be using so when writing code you know what you can call and where.
-
 ## Motor brake modes library
 The referenced "brake modes" are part of a pros class, you will always use one of the following as your brake modes:\
 `pros::E_MOTOR_BRAKE_HOLD`\

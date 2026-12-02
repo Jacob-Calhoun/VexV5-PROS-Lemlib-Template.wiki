@@ -1,6 +1,3 @@
-# Motor groups
-This section will focus on motors and what you can do with them, extra coding options and abilities may be located in the [extra syntax section](#extra-stuff)
-
 ## Define your motor groups
 Now let's define some motor groups. Navigate back to `globals.hpp` and find the motor group lines similar to\
 `extern pros::MotorGroup MotorGroup1;`\

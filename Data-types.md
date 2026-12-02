@@ -1,5 +1,3 @@
-#Data types 
-
 ##Booleans 
 
 Booleans are the simplest data type. They store `true` or `false`. They can be extremely useful for making code more readable and simplifying large operations. When using booleans, we will declare them in our header file by writing `extern bool [name];`, we can then define the boolean by writing `[name] = [true/false];`. 

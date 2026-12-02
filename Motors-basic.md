@@ -1,6 +1,3 @@
-# Motors
-This section will focus on motors and what you can do with them, extra coding options and abilities may be located in the [extra syntax section](#extra-stuff)
-
 ## Define your motors
 Now let's define some motors. Navigate back to `globals.hpp` and find the motor lines similar to\
 `extern pros::Motor Motor1;`\

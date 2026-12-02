@@ -1,6 +1,3 @@
-# Functions you'll use
-The referenced functions are functions which will handle things for you. Ensuring you understand them is crucial.
-
 ## motor.move function
 The motor.move function is a function which tells motors to move based off a signed input from the domain of -127 to 127. The function requires you to write the name of the motor before being followed by `.move(n)` (where `-127<=n<=127`). Some examples are
 ```

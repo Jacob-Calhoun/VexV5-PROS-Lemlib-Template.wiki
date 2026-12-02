@@ -1,6 +1,3 @@
-# The pros commands you'll use
-When doing things with pros, you should rarely use more than `pros mu`, but here are a few other useful commands that may have been briefly covered.
-
 ## pros make
 The `pros make` command is a simple command which tells pros to compile your project without actually attempting to download it, as mentioned in an earlier tip, this can be useful to see if you have any real errors while writing code.
 

@@ -1,6 +1,3 @@
-# The git commands you'll use
-You'll use a few git commands, these commands may seem somewhat confusing so they'll be covered in this section.
-
 ## Sending and getting code from github
 This section will detail how to send code to github and how to pull it from github and work on it.
 
