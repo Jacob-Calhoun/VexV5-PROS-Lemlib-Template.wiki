@@ -1,7 +1,4 @@
-# Drivetrain properties
-This section will talk about drivetrains and what you can do with them for driver control.
-
-## Define your drivetrain
+# Define your drivetrain
 When opening your project, you should see files in the "src" and "include" folder dropdowns, these files will be where you do all your coding. Starting the project, we have to navigate to the proper files. Within the "include" dropdown, click on the `globals.hpp` file and look around.
 >[!TIP]
 >All of the .hpp files will be under the "include" dropdown, all of the .cpp files will be under the "src" dropdown.
