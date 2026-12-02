@@ -5,5 +5,10 @@
 ## Basic
 - [Drivetrain instructions](Drivetrain-properties-basic)
 - [Motor instructions](Motors-basic)
-- [Motor group instructions](
+- [Motor group instructions](Motorgroups-basic)
+- [Pneumatics instructions](Pneumatics-basic)
 ## Advanced
+- [Drivetrain instructions](Drivetrain-properties-basic)
+- [Motor instructions](Motors-basic)
+- [Motor group instructions](Motorgroups-basic)
+- [Pneumatics instructions](Pneumatics-basic)
