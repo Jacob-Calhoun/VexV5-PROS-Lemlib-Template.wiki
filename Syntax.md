@@ -10,7 +10,7 @@ We write in code in files. Some examples of our files are `globals.hpp`, `global
 
 Declarations are what we put in our header files. They serve to announce to the code that data types with given names exist. Some examples are as follows: 
 
-`` 
+```
 
 extern bool isIntaking;	// Creates a boolean  variable named isIntaking 
 
@@ -18,11 +18,11 @@ extern int motorCount;	// Creates an integer variable named motorCount
 
 extern double totalRobotMovement;	// Creates a double named totalRobotMovement 
 
-`` 
+```
 
 Notice the `extern` line, it tells the computer that this data will be defined somewhere else (our cpp file), but for now the computer knows it exists. This is an extremely important line, if you don't put it before these declarations, the computer will not look for your later definition (causing an error). However, not  all data types are declared in the header file. Some things, like structs and classes, are defined within the header file. Some examples are as follows: 
 
-`` 
+```
 
 struct  motorPositions =  {     // Creates a struct named motorPositions 
 
@@ -47,5 +47,4 @@ enum class buttons = {     // Creates a class named buttons
 	DIGITAL_BUTTON_Y     // Creates a member named DIGITAL_BUTTON_Y 
 
 } 
-
-`` 
+```
