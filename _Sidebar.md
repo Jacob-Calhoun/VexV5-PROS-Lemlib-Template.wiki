@@ -1,28 +1,33 @@
 # Installation instructions:
-- [Installation steps for Windows](Windows-installation-instructions)
+- [Installation steps for Windows](Windows-installation-instructions) <!--Not formatted-->
 
 # Things to know:
 ## Libraries you'll use:
-- [Libraries](Libraries-you'll-use)
+- [Libraries](Libraries-you'll-use) <!--Formatted, should be reviewed-->
 
 ## Functions you'll use:
-- [Functions](Functions-you'll-use)
+- [Functions](Functions-you'll-use) <!--Formatted, should be reviewed-->
 
 ## Downloading code:
-- [Terminal download instructions](Downloading-code-in-terminal)
+- [Terminal download instructions](Downloading-code-in-terminal) <!--Not formatted-->
 
 # Template instructions:
-## Basic instructions:
-- [Drivetrain instructions](Drivetrain-properties-basic)
-- [Motor instructions](Motors-basic)
-- [Motor group instructions](Motorgroups-basic)
-- [Pneumatics instructions](Pneumatics-basic)
-## Advanced instructions:
-- [Syntax explanations](#Syntax)
-- [Data type explanations](#Data-types)
-- [Drivetrain instructions](Drivetrain-properties-advanced)
-- [Motor instructions](Motors-advanced)
-- [Motor group instructions](Motorgroups-advanced)
-- [Pneumatics instructions](Pneumatics-advanced)
+## Basic documentation:
+### Basic template instructions:
+- [Drivetrain instructions](Drivetrain-properties-basic) <!--Not formatted-->
+- [Motor instructions](Motors-basic) <!--Not formatted-->
+- [Motor group instructions](Motorgroups-basic) <!--Not formatted-->
+- [Pneumatics instructions](Pneumatics-basic) <!--Not formatted-->
+## Advanced documentation:
+### Programming fundamentals:
+- [Syntax explanations](#Syntax) <!--Not finished-->
+- [Data type explanations](#Data-types) <!--Not finished-->
+- [Function explanations](#Functions) <!--Not finished-->
+### Advanced template instructions:
+- [Drivetrain instructions](Drivetrain-properties-advanced) <!--Not formatted-->
+- [Motor instructions](Motors-advanced) <!--Not formatted-->
+- [Motor group instructions](Motorgroups-advanced) <!--Not formatted-->
+- [Pneumatics instructions](Pneumatics-advanced) <!--Not formatted-->
 
 # Extras:
+- [PID explanation](#PID-explanation) <!--Not finished-->
