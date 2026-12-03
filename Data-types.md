@@ -47,17 +47,38 @@ In helpers.cpp:
 ```
 
 ## Arrays
-Arrays are a data type which stores a list of another data type, its size is fixed. We can declare them in the header file by writing `extern array<[data type], [length of array]> [name];`\
+Arrays are a data type which stores a list of another data type, its size is fixed. We can declare them in the header file by writing `extern array<[data type], [length of array]> [name];`, then define it using `[name] = {[value], [value], [value], etc.}` until your length matches your defined length.\
 **Examples:**
 ```
-
+In helpers.hpp:
+	extern std::array<int, 3> motorPositions;
+	extern std::array<std::string, 10> autonomousNames;
+In helpers.cpp:
+	motorPositions = {
+		0,
+		-65,
+		90
+	}
+	autonomousNames = {
+		"None",
+		"N/A1",
+		"N/A2",
+		"N/A3",
+		"N/A4",
+		"N/A5",
+		"N/A6",
+		"N/A7",
+		"N/A8",
+		"N/A9",
+	}
 ```
 
 ## Vectors
-Vectors are a data type which stores a list of another data type, its size is not fixed.
+Vectors are a data type which stores a list of another data type, its size is not fixed. We can declare them in the header file by writing `extern std::vector<[data type]> [name];`, then we define it using `[name] = {}
 **Examples:**
 ```
-
+In helpers.hpp:
+	extern std::vector<>
 ```
 
 ## Structs
