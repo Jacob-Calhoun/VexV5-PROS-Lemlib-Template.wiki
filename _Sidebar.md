@@ -20,9 +20,9 @@
 - [Pneumatics instructions](Pneumatics-basic) <!--Not formatted-->
 ## Advanced documentation:
 ### Programming fundamentals:
-- [Syntax explanations](#Syntax) <!--Not finished-->
-- [Data type explanations](#Data-types) <!--Not finished-->
-- [Function explanations](#Functions) <!--Not finished-->
+- [Syntax explanations](Syntax) <!--Not finished-->
+- [Data type explanations](Data-types) <!--Not finished-->
+- [Function explanations](Functions) <!--Not finished-->
 ### Advanced template instructions:
 - [Drivetrain instructions](Drivetrain-properties-advanced) <!--Not formatted-->
 - [Motor instructions](Motors-advanced) <!--Not formatted-->
