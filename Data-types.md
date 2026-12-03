@@ -1,5 +1,6 @@
 ## Booleans 
-Booleans are the simplest data type. They store `true` or `false`. They can be extremely useful for making code more readable and simplifying large operations. When using booleans, we will declare them in our header file by writing `extern bool [name];`, we can then define the boolean by writing `[name] = [true/false];`. 
+Booleans are the simplest data type. They store `true` or `false`. They can be extremely useful for making code more readable and simplifying large operations. When using booleans, we will declare them in our header file by writing `extern bool [name];`, we can then define the boolean by writing `[name] = [true/false];`.\
+**Examples:**
 ```
 In helpers.hpp: 
 	extern bool isDriving;     // Declares a boolean named isDriving 
@@ -10,7 +11,8 @@ In helpers.cpp:
 ```
 
 ## Integers 
-Integers are a data type which stores an integer value. We declare them in our header file using `extern int [name];`, we can then define the integer by writing `[name] = [integer];`. 
+Integers are a data type which stores an integer value. We declare them in our header file using `extern int [name];`, we can then define the integer by writing `[name] = [integer];`.\
+**Examples:**
 ```
 In helpers.hpp: 
 	extern int motorCount;     // Declares an integer named motorCount 
@@ -21,20 +23,48 @@ In helpers.cpp:
 ```
 
 ## Doubles 
-Doubles are a data type which stores a number, non-integer or integer. We declare them in our header file by writing `extern double [name];`, we can then define the double by writing `[name] = [number];`. 
+Doubles are a data type which stores a number, non-integer or integer. We declare them in our header file by writing `extern double [name];`, we can then define the double by writing `[name] = [number];`.\
+**Examples:**
 ```
 In helpers.hpp: 
 	extern double liftPosition;     // Declares a double named liftPosition 
 	extern double distanceMoved;     // Declares a double named distanceMoved
+In helpers.cpp:
+	liftPosition = 165.3;     // Defines liftPosition's value as 165.3
+	distanceMoved = 0.0;     // Defines distanceMoved's value as 0.0
+```
+
+## Strings
+Strings are a data type which stores a piece of text. We can declare them in the header file by writing `extern std::string [name];`, we can then define the string by writing `[name] = "[text]";`\
+**Examples:**
+```
+In helpers.hpp:
+	extern std::string robotName;     // Declares a string named robotName
+	extern std::string gameName;     // Declares a string named gameName
+In helpers.cpp:
+	robotName = "Bob";     // Defines robotName's value as Bob
+	gameName = "Pushback";     // Defines gameName's value as Pushback
 ```
 
 ## Arrays
-Arrays are a data type which stores a list of another data type, the size is fixed.
+Arrays are a data type which stores a list of another data type, its size is fixed. We can declare them in the header file by writing `extern array<[data type], [length of array]> [name];`\
+**Examples:**
+```
+
+```
 
 ## Vectors
 Vectors are a data type which stores a list of another data type, its size is not fixed.
+**Examples:**
+```
+
+```
 
 ## Structs
+**Examples:**
+```
+
+```
 
 ## Classes
 
