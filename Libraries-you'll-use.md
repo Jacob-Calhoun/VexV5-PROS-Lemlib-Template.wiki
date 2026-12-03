@@ -3,7 +3,13 @@ The referenced "brake modes" are part of a pros class, you will always use one o
 `pros::E_MOTOR_BRAKE_HOLD`\
 `pros::E_MOTOR_BRAKE_BRAKE`\
 `pros::E_MOTOR_BRAKE_COAST`\
-These will be used in the [motor.set_brake_mode function](#motorset_brake_mode-function).
+These will be used in the [motor.set_brake_mode function](Functions-you'll-use#motorset_brake_mode-function).\
+**Examples:**
+```
+intake.set_brake_mode(pros::E_MOTOR_BRAKE_HOLD);    // Tells the motor to try and hold exactly where it was when told to brake
+claw.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);    // Tells the motor to come to a stop but not hold position
+lift.set_brake_mode(pros::E_MOTOR_BRAKE_COAST);    // Tells the motor to just turn off and allow spin
+```
 
 ## Pros controller button library
 The referenced "buttons" are part of a pros class, you will always use one of the following as your buttons on the controller:\
@@ -19,16 +25,27 @@ The referenced "buttons" are part of a pros class, you will always use one of th
 `pros::E_CONTROLLER_DIGITAL_A`\
 `pros::E_CONTROLLER_DIGITAL_R1`\
 `pros::E_CONTROLLER_DIGITAL_R2`\
-These ask for the button, it then must be passed through the [buttonStatus function](#buttonstatus-function) (or the\
-`master.get_digital`/`master.get_digital_new_press`/`master.get_digital_new_release`\
-function family for those more advanced) to get the button's state as a boolean[^3] value.
+These ask for the button, it will then be passed through the [buttonStatus function](Functions-you'll-use#buttonstatus-function) to get the button's state as a boolean value.\
+**Examples:**
+```
+buttonStatus(pros::E_CONTROLLER_DIGITAL_UP);    // Uses up arrow button
+buttonStatus(pros::E_CONTROLLER_DIGITAL_LEFT, buttonPressTypes::HELD);  // Uses left arrow button
+buttonStatus(pros::E_CONTROLLER_DIGITAL_B, buttonPressTypes::NEW_PRESS);    // Uses B button
+buttonStatus(pros::E_CONTROLLER_DIGITAL_X, buttonPressTypes::NEW_RELEASE);  // Uses A button
+```
 
 ## Button press types library
 The referenced "press types" are part of a custom class, you will always use one of the following as your type:\
 `buttonPressTypes::HELD`\
 `buttonPressTypes::NEW_PRESS`\
 `buttonPressTypes::NEW_RELEASE`\
-These tell the [buttonStatus function](#buttonStatus-function) what boolean[^3] value to return for a specified button's behavior.
+These tell the [buttonStatus function](#buttonStatus-function) what boolean value to return for a specified button's behavior.
+**Examples:**
+```
+buttonStatus(pros::E_CONTROLLER_DIGITAL_LEFT, buttonPressTypes::HELD);  // Uses held type
+buttonStatus(pros::E_CONTROLLER_DIGITAL_B, buttonPressTypes::NEW_PRESS);    // Uses newly pressed type
+buttonStatus(pros::E_CONTROLLER_DIGITAL_X, buttonPressTypes::NEW_RELEASE);  // Uses newly released type
+```
 
 ## Tracking wheels library
 The referenced "tracking wheel types" are as follows:\
@@ -45,9 +62,10 @@ The referenced "tracking wheel types" are as follows:\
 `OLD_4`\
 `NEW_4_HALF`\
 `OLD_4_HALF`\
-These will be used in [autonomous sensor definitions](#defining-autonomous-sensors) for your tracking wheels.
-
-[^1]: Theta values are the direction which the robot faces, it can be both positive or negative. 0/360 directly forward, 180/-180 are directly backward, and so forth.
-[^2]: Commits are git savestates of your code, they're meant to be pushed to github in order to allow you to work on multiple devices or have a saved copy of your code if needed.
-[^3]: Booleans are a type of data which is either set to true or false.
-[^4]: A statement that goes in .hpp files, it tells the compiler that an object exists and is defined within another file
+These will be used in autonomous sensor definitions for your tracking wheels.\
+**Examples:**
+```
+lemlib::TrackingWheel horizontalTrackingWheel(&horizontalEncoder, lemlib::Omniwheel::NEW_2, 0); // Uses new 2 inch wheels
+lemlib::TrackingWheel horizontalTrackingWheel(&horizontalEncoder, lemlib::Omniwheel::NEW_275, 0); // Uses new 2.75 inch wheels
+lemlib::TrackingWheel horizontalTrackingWheel(&horizontalEncoder, lemlib::Omniwheel::NEW_32, 0); // Uses new 3.2 inch wheels
+```

@@ -9,7 +9,7 @@
 - [Functions](Functions-you'll-use)
 
 ## Downloading code:
-- [Terminal download instructions](Downloading-code-terminal)
+- [Terminal download instructions](Downloading-code-in-terminal)
 
 # Template instructions:
 ## Basic instructions:
