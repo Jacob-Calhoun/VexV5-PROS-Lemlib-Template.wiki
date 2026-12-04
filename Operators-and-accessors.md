@@ -20,7 +20,7 @@
 
 ## Or operator (||)
 
-## Reference operator (&)
+## Address of operator (&)
 
 ## Dereference operator (*)
 
