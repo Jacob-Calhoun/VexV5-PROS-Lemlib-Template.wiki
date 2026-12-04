@@ -39,11 +39,11 @@ Characters are a data type which stores a single character. They are declared in
 **Examples:**
 ```
 In helpers.hpp:
-    extern char autonomousPath;     // Declares a char named autonomousPath
-    extern char pneumaticPort;     // Declares a char named pneumaticPort
+	extern char autonomousPath;     // Declares a char named autonomousPath
+	extern char pneumaticPort;     // Declares a char named pneumaticPort
 In helpers.cpp:
-    autonomousPath = 'A';     // Defines autonomousPath's value as A
-    pneumaticPort = 'D';     // Defines pneumaticPort's value as D
+	autonomousPath = 'A';     // Defines autonomousPath's value as A
+	pneumaticPort = 'D';     // Defines pneumaticPort's value as D
 ```
 
 ## Strings
@@ -58,8 +58,17 @@ In helpers.cpp:
 	gameName = "Pushback";     // Defines gameName's value as Pushback
 ```
 
-## Reference
+## References
+References are a data type which stores the address of another data type. References, though, are different from other data types in two main ways. References cannot be declared, only defined. Furthermore, the definition is written in either the header or coding file depending on the use-case of the reference. Defining within either file is written as `[data type]& [name] = [variable of same data type];`\
+**Examples:**
+```
+In helpers.hpp:
+	const double Pi = 3.14;     // Defines a constant value named Pi as 3.14
+	double& wheelConst = Pi;     // Defines a reference named wheelConst which is equal to 3.14
+	pros::Motor intake;     // Declares a motor named intake
+In helpers.cpp:
+```
 
-## Pointer
+## Pointers
 
-## Constant
+## Constants
