@@ -67,7 +67,7 @@ In helpers.hpp:
 	double& wheelConst = Pi;     // Defines a reference named wheelConst which is equal to 3.14
 	pros::Motor intake;     // Declares a motor named intake
 In helpers.cpp:
-	pros::Motor intake(-3, pros::v5::MotorGear::green);     // Defines the motor named intake
+	pros::Motor intake(-3, pros::v5::MotorGearset::green);     // Defines the motor named intake
 	pros::Motor& motor1 = intake;     // Defines a reference named motor1 which references the motor named intake
 ```
 
