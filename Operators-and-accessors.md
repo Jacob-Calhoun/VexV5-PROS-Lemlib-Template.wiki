@@ -20,6 +20,10 @@
 
 ## Or operator (||)
 
+## Reference operator (&)
+
+## Dereference operator (*)
+
 ## Member access operator (.)
 
 ## Member access through pointer operator (->)
