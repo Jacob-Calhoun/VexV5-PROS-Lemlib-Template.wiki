@@ -26,4 +26,4 @@
 
 ## Scope resolution operator (::)
 
-## Indexing operator
+## Indexing operator ([])
