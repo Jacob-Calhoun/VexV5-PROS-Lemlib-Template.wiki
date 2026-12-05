@@ -29,7 +29,17 @@
 .Programming fundamentals:
 [%collapsible]
 ====
-* link:Syntax[Basic syntax]
+.Basic syntax:
+[%collapsible]
+=====
+* link:Syntax[Syntax page]
+* link:Syntax#Files[Files]
+* link:Syntax#Variables[Variables]
+* link:Syntax#Declarations[Declarations]
+* link:Syntax#Initializations[Initializations]
+* link:Syntax#Definitions[Definitions]
+* link:Syntax#Namespaces[Namespaces]
+=====
 * link:Data-types[Data type explanations]
 * link:Data-structures[Data structure explanations]
 * link:Classes-and-objects[Classes and objects explanations]
