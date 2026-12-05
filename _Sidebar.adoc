@@ -1,0 +1,50 @@
+== Home page
+* link:Home[Home]
+
+== Installation instructions:
+* link:Windows-installation-instructions[Installation steps for Windows]
+
+== Things to know:
+=== Libraries you’ll use:
+* link:Libraries-you'll-use[Libraries]
+
+=== Functions you’ll use:
+* link:Functions-you'll-use[Functions]
+
+=== Downloading code:
+* link:Downloading-code-in-terminal[Terminal download instructions]
+
+== Template instructions:
+=== Basic documentation:
+.Basic template instructions:
+[%collabsible]
+====
+* link:Drivetrain-properties-basic[Drivetrain instructions]
+* link:Motors-basic[Motor instructions]
+* link:Motorgroups-basic[Motor group instructions]
+* link:Pneumatics-basic[Pneumatics instructions]
+====
+
+== Advanced documentation: 
+.Programming fundamentals:
+[%collapsible]
+====
+* link:Syntax[Basic syntax]
+* link:Data-types[Data type explanations]
+* link:Data-structures[Data structure explanations]
+* link:Classes-and-objects[Classes and objects explanations]
+* link:Operators-and-accessors[Operators and accessors explanations]
+* link:Functions[Function explanations] 
+====
+
+.Advanced template instructions:
+[%collapsible]
+====
+* link:Drivetrain-properties-advanced[Drivetrain instructions]
+* link:Motors-advanced[Motor instructions]
+* link:Motorgroups-advanced[Motor group instructions]
+* link:Pneumatics-advanced[Pneumatics instructions]
+====
+
+== Extras:
+* link:#PID-explanation[PID explanation]
