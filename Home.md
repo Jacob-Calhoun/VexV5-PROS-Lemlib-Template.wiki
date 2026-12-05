@@ -12,3 +12,7 @@ Okay so right now we need the following things:
 # Table of Contents
 
 ## Installation instructions
+<details>
+    <summary>[Installation steps for Windows](Windows-installation-instructions)</summary>
+        -[Installing VSCode](Windows-installation-instructions#installing-vscode)
+</details>
