@@ -4,7 +4,7 @@ Booleans are the simplest data type. They store `true` or `false`. They can be e
 ```cpp
 In helpers.hpp: 
 	extern bool isDriving;     // Declares a boolean named isDriving 
-	extern bool liftMoving     // Declares a boolean named liftMoving
+	extern bool liftMoving;     // Declares a boolean named liftMoving
 
 In helpers.cpp: 
 	isDriving = false;     // Defines isDriving  as false 

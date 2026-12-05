@@ -67,6 +67,6 @@ In helpers.hpp:
     };     // Closes defintion for motorInformation
 ```
 
-## Class
+## Classes
 
-## Enum
+## Enums
