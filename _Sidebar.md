@@ -3,10 +3,10 @@
 
 # Things to know:
 ## Libraries you'll use:
-- [Libraries](Libraries-you'll-use) <!--Formatted, should be reviewed-->
+- [Libraries](Libraries-you'll-use) <!--Finished, should be reviewed-->
 
 ## Functions you'll use:
-- [Functions](Functions-you'll-use) <!--Formatted, should be reviewed-->
+- [Functions](Functions-you'll-use) <!--Finished, should be reviewed-->
 
 ## Downloading code:
 - [Terminal download instructions](Downloading-code-in-terminal) <!--Not formatted-->
@@ -21,7 +21,7 @@
 ## Advanced documentation:
 ### Programming fundamentals:
 - [Basic syntax](Syntax) <!--Not finished-->
-- [Data type explanations](Data-types) <!--Not finished-->
+- [Data type explanations](Data-types) <!--Finished, needs to be reviewed-->
 - [Data structure explanations](Data-structures) <!--Not finished-->
 - [Operators and accessors explanations](Operators-and-accessors)
 - [Function explanations](Functions) <!--Not finished-->

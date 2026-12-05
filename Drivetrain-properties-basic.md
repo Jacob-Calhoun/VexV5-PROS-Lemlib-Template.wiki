@@ -8,21 +8,21 @@ Near the top of this file, you should see a line like\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Explanation:** These are motor group declarations[^4]. A declaration[^4] is what goes in your .hpp files, it tells your code that this group of motors exist and are named drivetrainLeft, but it will not be defined in this file.\
 \
 Now navigate to the `globals.cpp` file, in there you should find\
-```
+```cpp
 pros::MotorGroup drivetrainLeft({1,1}, pros::v5::MotorGearset::green);
 pros::MotorGroup drivetrainRight({1,1}, pros::v5::MotorGearset::green);
 ```
 We are going to change these `{1,1}` sections to match your actual drivetrain. Take the port numbers that your left drivetrain is plugged into and replace the 1's with those numbers. Now, repeat this for your right side motors. If you have a 6-motor drivetrain, add another comma and the third port number.\
 **Examples:**\
 **1. 4-motor drivetrain motor ports**
-```
+```cpp
 In globals.cpp file:
     pros::MotorGroup drivetrainLeft({2,3}, pros::v5::MotorGearset::green);
     pros::MotorGroup drivetrainRight({4,9}, pros::v5::MotorGearset::green);
 ```
 \
 **2. 6-motor drivetrain motor ports**
-```
+```cpp
 In globals.cpp file:
     pros::MotorGroup drivetrainLeft({2,3,5}, pros::v5::MotorGearset::green);
     pros::MotorGroup drivetrainRight({4,9,11}, pros::v5::MotorGearset::green);
@@ -31,21 +31,21 @@ In globals.cpp file:
 \
 We're not done, though! Motors on opposite sides of your drivetrain need to spin in the same direction (both spinning forwards should move your drivetrain forward), if your motors on the left are oriented the same and motors on the right are oriented the same, they would be `{1,2}`/`{1,2,3}` and `{-3,-4}`/`{-4,-5,-6}` respectively. A negative number for a port number means inverted, forward becomes backward and vice versa. When we test it in a moment, if the drivetrain drives incorrectly, that's okay! Just change the negative/positive ports until it begins working, you should be able to figure out which should be negative and positive by talking to your builder and experimenting. Some examples are the following:\
 **1. 4-motor drivetrain with motors facing opposite ways**
-```
+```cpp
 In globals.cpp file:
     pros::MotorGroup drivetrainLeft({4,-8}, pros::v5::MotorGearset::green);
     pros::MotorGroup drivetrainRight({12,-9}, pros::v5::MotorGearset::green);
 ```
 \
 **2. 4-motor drivetrain with motors facing the same way**
-```
+```cpp
 In globals.cpp file:
     pros::MotorGroup drivetrainLeft({-3,-2}, pros::v5::MotorGearset::green);
     pros::MotorGroup drivetrainRight({5,17}, pros::v5::MotorGearset::green);
 ```
 \
 **3. 6-motor drivetrain with motors facing the same way**
-```
+```cpp
 In globals.cpp file:
     pros::MotorGroup drivetrainLeft({-4,-8,-3}, pros::v5::MotorGearset::green);
     pros::MotorGroup drivetrainRight({12,9,18}, pros::v5::MotorGearset::green);
