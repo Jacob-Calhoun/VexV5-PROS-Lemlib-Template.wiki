@@ -66,7 +66,3 @@ In helpers.hpp:
         pros::motor_brake_mode_e = pros::E_MOTOR_BRAKE_HOLD;     // Defines a pros::motor_brake_mode_e and assigns a default value of pros::E_MOTOR_BRAKE_HOLD
     };     // Closes defintion for motorInformation
 ```
-
-## Classes
-
-## Enums

@@ -26,7 +26,8 @@
 - [Basic syntax](Syntax) <!--Not finished-->
 - [Data type explanations](Data-types) <!--Finished, needs to be reviewed-->
 - [Data structure explanations](Data-structures) <!--Not finished-->
-- [Operators and accessors explanations](Operators-and-accessors)
+- [Classes and objects explanations](Classes-and-objects) <!--Not finished-->
+- [Operators and accessors explanations](Operators-and-accessors) <!--Not finished-->
 - [Function explanations](Functions) <!--Not finished-->
 ### Advanced template instructions:
 - [Drivetrain instructions](Drivetrain-properties-advanced) <!--Not formatted-->
