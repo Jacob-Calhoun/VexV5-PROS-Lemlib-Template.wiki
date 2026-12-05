@@ -11,6 +11,7 @@ Okay so right now we need the following things:
 
 # Table of Contents
 ## Installation instructions
+<details>
 - [Installation steps for Windows](Windows-installation-instructions)
     - [Installing VSCode](Windows-installation-instructions#installing-vscode)
     - [Installing git](Windows-installation-instructions#installing-git)
@@ -21,6 +22,7 @@ Okay so right now we need the following things:
         - [Required extensions](Windows-installation-instructions#required)
         - [Desired extensions](Windows-installation-instructions#desired)
     - [Installing pros CLI and Toolchain](Windows-installation-instructions#installing-the-required-pros-cli--toolchain)
+</details>
 ## Things to know
 - [Libraries you'll use](Libraries-you'll-use)
     - [Motor brake modes library](Libraries-you'll-use#motor-brake-modes-library)
