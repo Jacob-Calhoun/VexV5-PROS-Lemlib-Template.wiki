@@ -54,7 +54,14 @@
 * link:Data-types#Constants[Constants]
 * link:Data-types#Optionals[Optionals]
 =====
-* link:Data-structures[Data structure explanations]
+.Data structures:
+[%collapsible]
+=====
+* link:Data-structures[Data structures page]
+* link:Data-structures#Arrays[Arrays]
+* link:Data-structures#Vectors[Vectors]
+* link:Data-structures#Structs[Structs]
+=====
 * link:Classes-and-objects[Classes and objects explanations]
 * link:Operators-and-accessors[Operators and accessors explanations]
 * link:Functions[Function explanations] 
