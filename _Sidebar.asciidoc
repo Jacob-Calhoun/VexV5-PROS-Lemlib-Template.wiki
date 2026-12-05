@@ -89,7 +89,7 @@
 * link:Operators-and-accessors#Member-access-operator[Member access operator (.)]
 * link:Operators-and-accessors#Member-access-through-pointer-operator[Member access through pointer operator (->)]
 * link:Operators-and-accessors#Scope-resolution-operator[Scope resolution operator (::)]
-* link:Operators-and-accessors#Indexing-operator[Indexing operator ([])]
+* link:Operators-and-accessors#Indexing-operator[Indexing operator (\[\])]
 =====
 .Functions:
 [%collapsible]
