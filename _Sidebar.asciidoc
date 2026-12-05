@@ -62,9 +62,40 @@
 * link:Data-structures#Vectors[Vectors]
 * link:Data-structures#Structs[Structs]
 =====
-* link:Classes-and-objects[Classes and objects explanations]
-* link:Operators-and-accessors[Operators and accessors explanations]
-* link:Functions[Function explanations] 
+.Classes and objects:
+[%collapsible]
+=====
+* link:Classes-and-objects[Classes and objects page]
+* link:Classes-and-objects#Classes[Classes]
+* link:Classes-and-objects#Objects[Objects]
+=====
+.Operators and accessors:
+[%collapsible]
+=====
+* link:Operators-and-accessors[Operators and accessors page]
+* link:Operators-and-accessors#Assignment-operator[Assignment operator (=)]
+* link:Operators-and-accessors#Equality-operator[Equality operator (==)]
+* link:Operators-and-accessors#Addition-operator[Addition operator (+)]
+* link:Operators-and-accessors#Increment-operator[Increment operator (++)]
+* link:Operators-and-accessors#Subtraction-operator[Subtraction operator (-)]
+* link:Operators-and-accessors#Decrement-operator[Decrement operator (--)]
+* link:Operators-and-accessors#Multiplication-operator[Multiplication operator (*)]
+* link:Operators-and-accessors#Division-operator[Division operator (/)]
+* link:Operators-and-accessors#Not-operator[Not operator (!)]
+* link:Operators-and-accessors#And-operator[And operator (&&)]
+* link:Operators-and-accessors#Or-operator[Or operator (||)]
+* link:Operators-and-accessors#Address-of-operator[Address of operator (&)]
+* link:Operators-and-accessors#Dereference-operator[Dereference operator (*)]
+* link:Operators-and-accessors#Member-access-operator[Member access operator (.)]
+* link:Operators-and-accessors#Member-access-through-pointer-operator[Member access through pointer operator (->)]
+* link:Operators-and-accessors#Scope-resolution-operator[Scope resolution operator (::)]
+* link:Operators-and-accessors#Indexing-operator[Indexing operator ([])]
+=====
+.Functions:
+[%collapsible]
+=====
+* link:Functions[Functions page]
+=====
 ====
 
 .Advanced template instructions:
