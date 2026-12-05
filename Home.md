@@ -8,3 +8,7 @@ Okay so right now we need the following things:
 4. Add to PID explanation
 5. Add installation instructions for each system type
 -->
+
+# Table of Contents
+
+## Installation instructions
