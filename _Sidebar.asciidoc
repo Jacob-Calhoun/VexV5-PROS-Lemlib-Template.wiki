@@ -43,7 +43,7 @@
 .Data types:
 [%collapsible]
 =====
-* link:Data-types[Data types overview]
+* link:Data-types[Data types page]
 * link:Data-types#Booleans[Booleans]
 * link:Data-types#Integers[Integers]
 * link:Data-types#Doubles[Doubles]
