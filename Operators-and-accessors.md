@@ -1,24 +1,326 @@
 ## Assignment operator (=)
+The assignment operator is used on variables to assign/reassign their values. It cannot be used on constant variables.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;     // Declares an int named motorSpeed
+    extern bool motorMoving;     // Declares a double named motorMoving
+    const double goodMotorTemperature = 50;     // Initializes a constant double named goodMotorTemperature as 50 
+    extern double motorTemperature;     // Declares a double named motorTemperature
+
+In helpers.cpp:
+    int motorSpeed = 0;     // Initializes motorSpeed as equal to 0
+    bool motorMoving = false;     // Initializes motorMoving as equal to true
+    double motorTemperature = 30;     // Initialized motorTemperature as equal to 30
+
+In main.cpp:
+    if (motorTemperature > goodMotorTemperature) {
+        goodMotorTemperature = motorTemperature;     // Gives an error because constant cannot be changed
+    }
+```
 
 ## Equality operator (==)
+The equality operator is used to make a comparison between two expressions, asking if they are equal. If the compared expressions are equal, it returns true, else it returns false. Equality operators can be stacked using and/or operators. They are mostly used within conditional statements.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;     // Declares an int named motorSpeed
+    extern bool motorRightSpeed;     // Declares a double named motorRightSpeed
+
+In helpers.cpp:
+    int motorSpeed = 75;     // Initializes motorSpeed as 75
+    bool motorRightSpeed = false;     // Initializes motorRightSpeed as false
+    if (motorSpeed == 75) {     // Compares motorSpeed to 75, returns true in this case
+        motorRightSpeed = true;     // Sets motorRightSpeed to true
+    }
+
+    motorSpeed = 50;     // Sets motorSpeed to be 50
+
+    if (motorSpeed == 75) {     // Compares motorSpeed to 75, returns false in this case
+        motorRightSpeed = true;     // Sets motorRightSpeed to true
+    } else {     // Runs if the conditional statement returns as false
+        motorRightSpeed = false;     // Sets motorRightSpeed to false
+    }
+```
+
+## Inequality operator (!=)
+The inequality operator is used to make a comparison between two expressions, asking if they are not equal. If the compared expressions are not equal, it returns true, else it returns false. Inequality operators can be stacked using and/or operators. They are mostly used within conditional statements.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;     // Declares an int named motorSpeed
+    extern bool motorRightSpeed;     // Declares a double named motorRightSpeed
+
+In helpers.cpp:
+    int motorSpeed = 75;     // Initializes motorSpeed as 75
+    bool motorRightSpeed = true;     // Initializes motorRightSpeed as true
+    if (motorSpeed != 75) {     // Compares motorSpeed to 75, returns false in this case
+        motorRightSpeed = false;     // Sets motorRightSpeed to false
+    }
+
+    motorSpeed = 50;     // Sets motorSpeed to be 50
+
+    if (motorSpeed != 75) {     // Compares motorSpeed to 75, returns true in this case
+        motorRightSpeed = false;     // Sets motorRightSpeed to false
+    } else {     // Runs if the conditional statement returns as false
+        motorRightSpeed = true;     // Sets motorRightSpeed to true
+    }
+```
+## Greater than operator (>)
+The greater than operator is used to make a comparison between two expressions, asking if the left side is greater than the right. If the left is greater, it returns true, else it returns false. The greater than operator can only be used for numerical data types. The operator can be stacked using and/or operators.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;     // Declares an int named motorSpeed
+    extern bool motorTooFast;     // Declares a bool named motorTooFast
+    extern bool motorRightSpeed;     // Declares a double named motorRightSpeed
+
+In helpers.cpp:
+    int motorSpeed = 75;     // Initializes motorSpeed as 75
+    bool motorTooFast = false;     // Initializes motorTooFast as false
+    bool motorRightSpeed = true;     // Initializes motorRightSpeed as true
+    if (motorSpeed > 75) {     // Compares motorSpeed to 75, returns false in this case
+        motorTooFast = false;     // Sets motorRightSpeed to true
+    }
+
+    motorSpeed = 90;     // Sets motorSpeed to be 90
+
+    if (motorSpeed > 75) {     // Compares motorSpeed to 75, returns true in this case
+        motorTooFast = true;     // Sets motorTooFast to true
+    } else {     // Runs if the conditional statement returns as false
+        motorMotorTooFast = false;     // Sets motorTooFast to false
+    }
+```
+## Greater than equal to operator (>=)
+The greater than or equal to operator is used to make a comparison between two expressions, asking if the left side is greater than or equal to the right. If the left side is greater than or equal to the right, it returns true, else it returns false. The operator can be combined with and/or operators to compare multiple expressions.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;     // Declares an int named motorSpeed
+    extern bool motorTooFast;     // Declares a bool named motorTooFast
+
+In helpers.cpp:
+    int motorSpeed = 75;     // Initializes motorSpeed as 75
+    bool motorTooFast = false;     // Initializes motorTooFast as false
+
+    if (motorSpeed >= 75) {     // Compares motorSpeed to 75, returns true in this case
+        motorTooFast = true;     // Sets motorTooFast to true
+    }
+
+    motorSpeed = 50;     // Sets motorSpeed to be 50
+
+    if (motorSpeed >= 75) {     // Compares motorSpeed to 75, returns false in this case
+        motorTooFast = true;     // Sets motorTooFast to true
+    } else {
+        motorTooFast = false;     // Sets motorTooFast to false
+    }
+```
+
+## Less than operator (<)
+The less than or equal to operator is used to make a comparison between two expressions, asking if the left side is smaller than or equal to the right. If the left side is smaller than or equal to the right, it returns true, else it returns false. The operator can be combined with and/or operators to compare multiple expressions.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;     // Declares an int named motorSpeed
+    extern bool motorTooSlow;     // Declares a bool named motorTooSlow
+
+In helpers.cpp:
+    int motorSpeed = 50;     // Initializes motorSpeed as 50
+    bool motorTooSlow = false;     // Initializes motorTooSlow as false
+
+    if (motorSpeed < 75) {     // Compares motorSpeed to 75, returns true in this case
+        motorTooSlow = true;     // Sets motorTooSlow to true
+    }
+
+    motorSpeed = 90;     // Sets motorSpeed to be 90
+
+    if (motorSpeed < 75) {     // Compares motorSpeed to 75, returns false in this case
+        motorTooSlow = true;     // Sets motorTooSlow to true
+    } else {
+        motorTooSlow = false;     // Sets motorTooSlow to false
+    }
+```
+
+## Less than equal to operator (<=)
+The less than or equal to operator is used to make a comparison between two expressions, asking if the left side is smaller than or equal to the right. If the left side is smaller than or equal to the right, it returns true, else it returns false. The operator can be combined with and/or operators to compare multiple expressions.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;     // Declares an int named motorSpeed
+    extern bool motorTooSlow;     // Declares a bool named motorTooSlow
+
+In helpers.cpp:
+    int motorSpeed = 75;     // Initializes motorSpeed as 75
+    bool motorTooSlow = false;     // Initializes motorTooSlow as false
+
+    if (motorSpeed <= 75) {     // Compares motorSpeed to 75, returns true in this case
+        motorTooSlow = true;     // Sets motorTooSlow to true
+    }
+
+    motorSpeed = 90;     // Sets motorSpeed to be 90
+
+    if (motorSpeed <= 75) {     // Compares motorSpeed to 75, returns false in this case
+        motorTooSlow = true;     // Sets motorTooSlow to true
+    } else {
+        motorTooSlow = false;     // Sets motorTooSlow to false
+    }
+```
 
 ## Addition operator (+)
+The addition operator is used to add two expressions together. It returns the sum of the two expressions. It can be used with numerical data types and can be combined with other arithmetic operators.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;     // Declares an int named motorSpeed
+    extern int motorAcceleration;     // Declares an int named motorAcceleration
 
+In helpers.cpp:
+    int motorSpeed = 50;     // Initializes motorSpeed as 50
+    int motorAcceleration = 25;     // Initializes motorAcceleration as 25
+
+    int totalSpeed = motorSpeed + motorAcceleration;     // Adds both values, resulting in 75
+
+    motorSpeed = motorSpeed + 10;     // Increases motorSpeed by 10, resulting in 60
+```
 ## Increment operator (++)
+The increment operator is used to increase a variable's value by 1. It can be placed before or after a variable. When placed before a variable (prefix), the variable is incremented before its value is used. When placed after a variable (postfix), its original value is used before it is incremented.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;     // Declares an int named motorSpeed
 
+In helpers.cpp:
+    int motorSpeed = 50;     // Initializes motorSpeed as 50
+
+    motorSpeed++;     // Increases motorSpeed by 1, resulting in 51
+
+    ++motorSpeed;     // Increases motorSpeed by 1, resulting in 52
+```
 ## Subtraction operator (-)
+The subtraction operator is used to subtract one expression from another. It returns the difference between the left expression and the right expression. It can be used with numerical data types and can be combined with other arithmetic operators.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;     // Declares an int named motorSpeed
+    extern int speedReduction;     // Declares an int named speedReduction
+
+In helpers.cpp:
+    int motorSpeed = 75;     // Initializes motorSpeed as 75
+    int speedReduction = 25;     // Initializes speedReduction as 25
+
+    int totalSpeed = motorSpeed - speedReduction;     // Subtracts both values, resulting in 50
+
+    motorSpeed = motorSpeed - 10;     // Decreases motorSpeed by 10, resulting in 65
+```
 
 ## Decrement operator (--)
+The decrement operator is used to decrease a variable's value by 1. It can be placed before or after a variable. When placed before a variable (prefix), the variable is decremented before its value is used. When placed after a variable (postfix), its original value is used before it is decremented.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed = 50;     // Declares an int named motorSpeed
+
+In helpers.cpp:
+    int motorSpeed = 50;     // Initializes motorSpeed as 50
+
+    motorSpeed--; // Decreases motorSpeed by 1, resulting in 49
+
+    --motorSpeed; // Decreases motorSpeed by 1, resulting in 48
+```
 
 ## Multiplication operator (*)
+The multiplication operator is used to multiply two expressions together. It returns the product of the two expressions. It can be used with numerical data types and can be combined with other arithmetic operators.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;          // Declares an int named motorSpeed
+    extern int speedMultiplier;     // Declares an int named speedMultiplier
+
+In helpers.cpp:
+    int motorSpeed = 10;            // Initializes motorSpeed as 10
+    int speedMultiplier = 3;        // Initializes speedMultiplier as 3
+
+    int totalSpeed = motorSpeed * speedMultiplier; // Multiplies both values, resulting in 30
+
+    motorSpeed = motorSpeed * 2;    // Multiplies motorSpeed by 2, resulting in 20
+```
 
 ## Division operator (/)
+The division operator is used to divide the left expression by the right expression. It returns the quotient of the two expressions. It can be used with numerical data types and can be combined with other arithmetic operators.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;          // Declares an int named motorSpeed
+    extern int speedDivider;        // Declares an int named speedDivider
+
+In helpers.cpp:
+    int motorSpeed = 100;           // Initializes motorSpeed as 100
+    int speedDivider = 4;           // Initializes speedDivider as 4
+
+    int totalSpeed = motorSpeed / speedDivider; // Divides both values, resulting in 25
+
+    motorSpeed = motorSpeed / 2;    // Divides motorSpeed by 2, resulting in 50
+```
 
 ## Not operator (!)
+The not operator is used to reverse a boolean expression. If the expression is true, it returns false. If the expression is false, it returns true. It is commonly used within conditional statements to check if something is not true.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern bool motorMoving;     // Declares a bool named motorMoving
 
+In helpers.cpp:
+    bool motorMoving = false;    // Initializes motorMoving as false
+
+    if (!motorMoving) {          // Returns true because motorMoving is false
+        motorMoving = true;
+    }
+
+    if (!motorMoving) {          // Returns false because motorMoving is now true
+        motorMoving = false;
+    }
+```
 ## And operator (&&)
+The and operator is used to combine two or more boolean expressions. It returns true only if all expressions are true. If even one expression is false, it returns false. It is commonly used within conditional statements to require multiple conditions to be met.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;          // Declares an int named motorSpeed
+    extern bool motorMoving;         // Declares a bool named motorMoving
+
+In helpers.cpp:
+    int motorSpeed = 75;             // Initializes motorSpeed as 75
+    bool motorMoving = true;         // Initializes motorMoving as true
+
+    if (motorSpeed > 50 && motorMoving) { // Returns true because both conditions are true
+        motorSpeed = 100;
+    }
+
+    if (motorSpeed > 50 && !motorMoving) { // Returns false because motorMoving is true
+        motorSpeed = 0;
+    }
+```
 
 ## Or operator (||)
+The or operator is used to combine two or more boolean expressions. It returns true if at least one expression is true. It only returns false if all expressions are false. It is commonly used within conditional statements when any one of multiple conditions can be met.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motorSpeed;          // Declares an int named motorSpeed
+    extern bool motorMoving;         // Declares a bool named motorMoving
+
+In helpers.cpp:
+    int motorSpeed = 25;             // Initializes motorSpeed as 25
+    bool motorMoving = false;        // Initializes motorMoving as false
+
+    if (motorSpeed > 50 || motorMoving) { // Returns false because both conditions are false
+        motorSpeed = 100;
+    }
+
+    if (motorSpeed > 50 || !motorMoving) { // Returns true because !motorMoving is true
+        motorSpeed = 75;
+    }
+```
 
 ## Address of operator (&)
 

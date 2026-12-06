@@ -95,16 +95,12 @@ In helpers.cpp:
 ```
 
 ## Constants
-Constants are a data type which modify another data type. They tell the computer that this data type cannot be used to change its value. They can be especially useful when writing functions that shouldn't modify something, helping to ensure that no unintended bugs emerge. To make a data type a constant, simply write `const` before its declaration. If it doesn't have a declaration, then write `const` before its initialization.\
+Constants are a data type which modify another data type. They tell the computer that this data type cannot be used to change its value. They can be especially useful when writing functions that shouldn't modify something, helping to ensure that no unintended bugs emerge. To make a data type a constant, simply write `const` before its initialization.\
 **Examples:**
 ```cpp
 In helpers.hpp:
-    extern const bool robotOn;     // Declares a constant boolean named robotOn
-    extern const double pi;     // Declares a constant double named pi
-
-In helpers.cpp:
-    robotOn = true;     // Initializes robotOn as equal to true
-    pi = 3.14159;     // Initializes pi as equal to 3.14159
+    const bool robotOn = true;     // Initializes a constant boolean named robotOn equal to true
+    const double pi = 3.14159;     // Initializes a constant double named pi equal to 3.14159
 ```
 ## Optionals
 Optionals are a data type which contain another data type. They tell the computer that the internal data type may or may not exist at any time. A nonexistent value is denoted as `std::nullopt`, else write a value. To use it, we write `std::optional<[data type]>` and the rest of the declaration notation stays the same. If you have no declaration, do it for your initialization.\
