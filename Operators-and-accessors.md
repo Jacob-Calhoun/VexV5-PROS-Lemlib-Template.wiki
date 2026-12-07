@@ -190,13 +190,15 @@ The increment operator is used to increase a variable's value by 1. It can be pl
 ```cpp
 In helpers.hpp:
     extern int motorSpeed;     // Declares an int named motorSpeed
+    extern int newSpeed;     // Declares an int named newSpeed
 
 In helpers.cpp:
     int motorSpeed = 50;     // Initializes motorSpeed as 50
 
-    motorSpeed++;     // Increases motorSpeed by 1, resulting in 51
+    newSpeed = motorSpeed++;     // Sets newSpeed to motorSpeed, then adds 1 to motorSpeed
+    // motorSpeed
 
-    ++motorSpeed;     // Increases motorSpeed by 1, resulting in 52
+    newSpeed = ++motorSpeed;     // Adds 1 to motorSpeed, then sets newSpeed to motorSpeed
 ```
 ## Subtraction operator (-)
 The subtraction operator is used to subtract one expression from another. It returns the difference between the left expression and the right expression. It can be used with numerical data types and can be combined with other arithmetic operators.\
