@@ -194,11 +194,13 @@ In helpers.hpp:
 
 In helpers.cpp:
     int motorSpeed = 50;     // Initializes motorSpeed as 50
+    int newSpeed = motorSpeed;     // Initializes newSpeed as motorSpeed
 
     newSpeed = motorSpeed++;     // Sets newSpeed to motorSpeed, then adds 1 to motorSpeed
-    // motorSpeed
+    // newSpeed is equal to 50, motorSpeed is equal to 51
 
     newSpeed = ++motorSpeed;     // Adds 1 to motorSpeed, then sets newSpeed to motorSpeed
+    // newSpeed is equal to 52, motorSpeed is equal to 52
 ```
 ## Subtraction operator (-)
 The subtraction operator is used to subtract one expression from another. It returns the difference between the left expression and the right expression. It can be used with numerical data types and can be combined with other arithmetic operators.\
@@ -222,14 +224,18 @@ The decrement operator is used to decrease a variable's value by 1. It can be pl
 **Examples:**
 ```cpp
 In helpers.hpp:
-    extern int motorSpeed = 50;     // Declares an int named motorSpeed
+    extern int motorSpeed;     // Declares an int named motorSpeed
+    extern int newSpeed;
 
 In helpers.cpp:
     int motorSpeed = 50;     // Initializes motorSpeed as 50
+    int newSpeed = motorSpeed;     // Initializes newSpeed as motorSpeed
 
-    motorSpeed--; // Decreases motorSpeed by 1, resulting in 49
+    newSpeed = motorSpeed--;     // Sets newSpeed to motorSpeed, then subtracts 1 to motorSpeed
+    // newSpeed is equal to 50, motorSpeed is equal to 49
 
-    --motorSpeed; // Decreases motorSpeed by 1, resulting in 48
+    newSpeed = --motorSpeed;     // Subtracts 1 to motorSpeed, then sets newSpeed to motorSpeed
+    // newSpeed is equal to 48, motorSpeed is equal to 48
 ```
 
 ## Multiplication operator (*)
