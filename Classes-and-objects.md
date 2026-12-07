@@ -24,7 +24,7 @@ In helpers.hpp:
                 motorPosition = motorStartPosition;     // Assigns starting position to motorPosition
             }     // Closes definition of constructor
         
-        private:
+        private:     // Tells the computer that these things cannot be called from outside the class
             int maxSpeed = 100;     // Initializes a private integer named maxSpeed
             int minSpeed = 0;     // Initialized a private integer named minSpeed
     };     // Closes initialization of Motor class
