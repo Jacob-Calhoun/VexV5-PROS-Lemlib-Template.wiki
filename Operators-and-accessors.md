@@ -337,10 +337,36 @@ The address of operator is used to receive the memory address of a data type or 
 **Examples:**
 ```cpp
 In helpers.hpp:
-    extern   
+    extern int motor1Speed;     // Declares an int named motor1Speed
+    extern int motor2Speed;     // Declares an int named motor2Speed
+    extern int motor3Speed;     // Declares an int named motor3Speed
+    extern int* desiredMotorSpeed;     // Declares an int pointer named desiredMotorSpeed
+
+In helpers.cpp:
+    int motor1Speed = 20;     // Initializes motor1Speed as 20
+    int motor2Speed = 50;     // Initializes motor2Speed as 50
+    int motor3Speed = 0;     // Initializes motor3Speed as 0
+    int* desiredMotorSpeed = &motor1Speed;     // Initializes desiredMotorSpeed motor1Speed's address
 ```
 ## Dereference operator (*)
+The dereference operator is used to retrieve the value at a memory location. They are normally used when working with pointers.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern int motor1Speed;     // Declares an int named motor1Speed
+    extern int motor2Speed;     // Declares an int named motor2Speed
+    extern int motor3Speed;     // Declares an int named motor3Speed
+    extern int* desiredMotorSpeed;     // Declares an int pointer named desiredMotorSpeed
 
+In helpers.cpp:
+    int motor1Speed = 20;     // Initializes motor1Speed as 20
+    int motor2Speed = 50;     // Initializes motor2Speed as 50
+    int motor3Speed = 0;     // Initializes motor3Speed as 0
+    int* desiredMotorSpeed = &motor1Speed;     // Initializes desiredMotorSpeed motor1Speed's address
+    if (*desiredMotorSpeed == 30) {     // Asks if the value at desiredMotorSpeed's address is equal to 30
+        *desiredMotorSpeed = 10;     // Reassigns the value at desiredMotorSpeed's address to 10
+    }
+```
 ## Member access operator (.)
 
 ## Member access through pointer operator (->)

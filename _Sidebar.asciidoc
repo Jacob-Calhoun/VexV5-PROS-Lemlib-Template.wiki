@@ -1,4 +1,3 @@
-== Home page
 * link:Home[Home]
 
 == Installation instructions:
@@ -76,6 +75,10 @@
 * link:Operators-and-accessors#Assignment-operator[Assignment operator (=)]
 * link:Operators-and-accessors#Equality-operator[Equality operator (==)]
 * link:Operators-and-accessors#Inequality-operator[Inequality operator (!=)]
+* link:Operators-and-accessors#Greater-than-operator[Greater than operator (>)]
+* link:Operators-and-accessors#Greater-than-equal-to-operator[Greater than equal to operator (>=)]
+* link:Operators-and-accessors#Less-than-operator[Less than operator (<)]
+* link:Operators-and-accessors#Less-than-equal-to-operator[Less than equal to operator (<=)]
 * link:Operators-and-accessors#Addition-operator[Addition operator (+)]
 * link:Operators-and-accessors#Increment-operator[Increment operator (++)]
 * link:Operators-and-accessors#Subtraction-operator[Subtraction operator (-)]
