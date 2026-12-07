@@ -75,6 +75,7 @@
 * link:Operators-and-accessors[Operators and accessors page]
 * link:Operators-and-accessors#Assignment-operator[Assignment operator (=)]
 * link:Operators-and-accessors#Equality-operator[Equality operator (==)]
+* link:Operators-and-accessors#Inequality-operator[Inequality operator (!=)]
 * link:Operators-and-accessors#Addition-operator[Addition operator (+)]
 * link:Operators-and-accessors#Increment-operator[Increment operator (++)]
 * link:Operators-and-accessors#Subtraction-operator[Subtraction operator (-)]
