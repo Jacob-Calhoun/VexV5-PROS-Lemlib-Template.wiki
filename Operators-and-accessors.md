@@ -14,6 +14,8 @@ In helpers.cpp:
     double motorTemperature = 30;     // Initialized motorTemperature as equal to 30
 
 In main.cpp:
+    motorSpeed = 50;     // Reassigns motorSpeed to 50
+    motorMoving = true;     // Reassigns motorMoving to true
     if (motorTemperature > goodMotorTemperature) {
         goodMotorTemperature = motorTemperature;     // Gives an error because constant cannot be changed
     }
