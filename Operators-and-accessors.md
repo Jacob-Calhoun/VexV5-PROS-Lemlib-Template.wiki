@@ -333,7 +333,12 @@ In helpers.cpp:
 ```
 
 ## Address of operator (&)
-
+The address of operator is used to receive the memory address of a data type or function. They are primarily used in pointer initializations/redefinitions.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    extern   
+```
 ## Dereference operator (*)
 
 ## Member access operator (.)
