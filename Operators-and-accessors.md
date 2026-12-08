@@ -333,7 +333,7 @@ In helpers.cpp:
 ```
 
 ## Address of operator (&)
-The address of operator is used to receive the memory address of a data type or function. They are primarily used in pointer initializations/redefinitions.\
+The address of operator is used to receive the memory address of a data type or function. They are primarily used in pointer initializations/redefinitions. To call it, simply put an ampersand (&) before the data type.\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -346,10 +346,10 @@ In helpers.cpp:
     int motor1Speed = 20;     // Initializes motor1Speed as 20
     int motor2Speed = 50;     // Initializes motor2Speed as 50
     int motor3Speed = 0;     // Initializes motor3Speed as 0
-    int* desiredMotorSpeed = &motor1Speed;     // Initializes desiredMotorSpeed motor1Speed's address
+    int* desiredMotorSpeed = &motor1Speed;     // Initializes desiredMotorSpeed with motor1Speed's address
 ```
 ## Dereference operator (*)
-The dereference operator is used to retrieve the value at a memory location. They are normally used when working with pointers.\
+The dereference operator is used to retrieve the value at a memory location. They are normally used when working with pointers. To call it, simply put an asterisk (*) before the data type.\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -362,15 +362,119 @@ In helpers.cpp:
     int motor1Speed = 20;     // Initializes motor1Speed as 20
     int motor2Speed = 50;     // Initializes motor2Speed as 50
     int motor3Speed = 0;     // Initializes motor3Speed as 0
-    int* desiredMotorSpeed = &motor1Speed;     // Initializes desiredMotorSpeed motor1Speed's address
+    int* desiredMotorSpeed = &motor1Speed;     // Initializes desiredMotorSpeed with motor1Speed's address
     if (*desiredMotorSpeed == 30) {     // Asks if the value at desiredMotorSpeed's address is equal to 30
         *desiredMotorSpeed = 10;     // Reassigns the value at desiredMotorSpeed's address to 10
     }
 ```
 ## Member access operator (.)
+The member access operator is used to access variables and functions within a member or struct. Using it follows the format of `[member or struct name].[variable name]` or `[member or struct name].[function name](function parameters)`.\
+**Examples:**
+```cpp
+In globals.hpp:
+    class Motor {
+        public:     // Tells the computer that these things can be called from outside the class
+            int portNumber;     // Declares an integer named portNumber
+            double motorPosition;     // Declares a double named motorPosition
+            double motorSpeed = 0;     // Initialized a double named motorSpeed
 
+            void move(int velocity) {
+                // Code would be here to make motor move
+            }
+            void brake() {
+                // Code would be here to make motor brake
+            }
+            double get_position() {
+                return motorPosition;     // Returns motor's position using motorPosition variable
+            }
+
+            Motor(int motorPortNumber, double motorStartPosition) {     // Opens definition of constructor
+                portNumber = motorPortNumber;     // Assigns given port number to portNumber
+                motorPosition = motorStartPosition;     // Assigns starting position to motorPosition
+            }     // Closes definition of constructor
+        
+        private:     // Tells the computer that these things cannot be called from outside the class
+            int maxSpeed = 100;     // Initializes a private integer named maxSpeed
+            int minSpeed = 0;     // Initialized a private integer named minSpeed
+    };
+
+    extern Motor intake;     // Declares a motor named intake
+In globals.cpp:
+    Motor intake(4, 0);     // Initializes intake
+
+In helpers.cpp:
+    intake.move(100);     // Dot operator calls the move function inside the Motor object
+```
 ## Member access through pointer operator (->)
+The member access through pointer operator serves mainly with pointer variables. It it shorthand for dereferencing members/objects and calling internal parts of them.\
+**Examples:**
+```cpp
+In globals.hpp:
+    class Motor {
+        public:     // Tells the computer that these things can be called from outside the class
+            int portNumber;     // Declares an integer named portNumber
+            double motorPosition;     // Declares a double named motorPosition
+            double motorSpeed = 0;     // Initialized a double named motorSpeed
+
+            void move(int velocity) {
+                // Code would be here to make motor move
+            }
+            void brake() {
+                // Code would be here to make motor brake
+            }
+            double get_position() {
+                return motorPosition;     // Returns motor's position using motorPosition variable
+            }
+
+            Motor(int motorPortNumber, double motorStartPosition) {     // Opens definition of constructor
+                portNumber = motorPortNumber;     // Assigns given port number to portNumber
+                motorPosition = motorStartPosition;     // Assigns starting position to motorPosition
+            }     // Closes definition of constructor
+        
+        private:     // Tells the computer that these things cannot be called from outside the class
+            int maxSpeed = 100;     // Initializes a private integer named maxSpeed
+            int minSpeed = 0;     // Initialized a private integer named minSpeed
+    };
+
+    extern Motor intake;     // Declares a motor named intake
+    extern Motor* desiredMotor;     // Declares a pointer named desiredMotor
+In globals.cpp:
+    Motor intake(4, 0);     // Initializes intake
+    Motor* desiredMotor = &intake;
+
+In helpers.cpp:
+    desiredMotor->move(100);     // Arrow operator dereferences desiredMotor and calls the move function
+    desiredMotor->get_position();     // Arrow operator dereferences desiredMotor and calls the get_position function
+```
 
 ## Scope resolution operator (::)
+The scope resolution operator serves to guide the computer on which namespace is being used. It can be called by writing `[namespace]::[name of accessed thing]`.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    namespace MotorControl {     // Opens namespace of MotorControl
+        int motorSpeed = 100;     // Initializes an int named motorSpeed
 
+        void move() {
+            // Motor movement code
+        }
+    }     // Closes namespace of MotorControl
+
+In helpers.cpp:
+    MotorControl::move();     // Scope resolution looks inside MotorControl for a move function
+    int speed = MotorControl::motorSpeed;     // Scope resolution looks inside MotorControl for a motorSpeed variable
+```
 ## Indexing operator ([])
+The indexing operator is used to access or modify individual elements within an array or other indexable data structures. It uses an index inside square brackets ([]) to specify which element we want to access.\
+**Examples:**
+```cpp
+In helpers.hpp:
+    int motorSpeeds[3] = {20, 50, 100};     // Initializes an int array named motorSpeeds
+    extern int firstMotorSpeed;     // Declares an int named firstMotorSpeed
+    extern int secondMotorSpeed;     // Declares an int named secondMotorSpeed
+
+In helpers.cpp:
+    int firstMotorSpeed = motorSpeeds[0];   // Returns 20
+    int secondMotorSpeed = motorSpeeds[1];  // Returns 50
+    motorSpeeds[2] = 75;    // Changes the third element to 75
+```

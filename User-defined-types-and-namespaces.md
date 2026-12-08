@@ -11,8 +11,8 @@ In helpers.hpp:
 
             void move(int velocity) {
                 // Code would be here to make motor move
-            }     // Closes definition of move function
-            void brake() {     // Opens definition of brake function
+            }
+            void brake() {
                 // Code would be here to make motor brake
             }
             double get_position() {
@@ -45,4 +45,32 @@ In main.cpp:
     if(intake.get_position() > 10) {     // Checks if intake motor is further than 10 degrees
         intake.brake();     // Brakes intake motor
     }
+```
+
+# Namespaces
+Namespaces are useful for grouping related things together and organizing code. They allow us to place variables, functions, classes, and other identifiers inside a named scope. This helps prevent naming conflicts when multiple parts of a program use the same names.\
+**Examples:**
+```cpp
+
+In helpers.hpp:
+    namespace MotorControl {     // Opens definition of MotorControl namespace
+        int motorSpeed = 100;     // Declares a variable inside the namespace
+        void move() {     // Declares a function inside the namespace
+            // Code would be here to make motor move
+        }
+        class Motor {     // Declares a class inside the namespace
+            public:
+                void brake() {
+                    // Code would be here to make motor brake
+                }
+        };
+    }     // Closes MotorControl namespace
+
+
+In main.cpp:
+
+    MotorControl::move();     // Calls move() inside MotorControl
+    int speed = MotorControl::motorSpeed;     // Accesses motorSpeed inside MotorControl
+    MotorControl::Motor intake;     // Creates a Motor object from the namespace
+    intake.brake();     // Calls brake on the intake object
 ```

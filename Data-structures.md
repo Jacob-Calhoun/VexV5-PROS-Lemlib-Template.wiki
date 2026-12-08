@@ -1,5 +1,5 @@
 ## Arrays
-Arrays are a data type which stores a list of another data type, its size is fixed. They can be declared in the header file by writing `extern array<[data type], [length of array]> [name];`, then defined using `[name] = {[value], [value], [value], etc.}` until your length matches your declared length.\
+Arrays are a data type which stores a list of another data type, its size is fixed. They can be declared in the header file by writing `extern array<[data type], [length of array]> [name]`, then defined using `[name] = {[value], [value], [value], etc.}` until your length matches your declared length.\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -26,7 +26,7 @@ In helpers.cpp:
 ```
 
 ## Vectors
-Vectors are a data type which stores a list of another data type, its size is not fixed. They can be declared in the header file by writing `extern std::vector<[data type]> [name];`, then they can be defined using `[name] = {[value], [value], [value], etc.}` until your length matches your declared length.\
+Vectors are a data type which stores a list of another data type, its size is not fixed. They can be declared in the header file by writing `extern std::vector<[data type]> [name]`, then they can be defined using `[name] = {[value], [value], [value], etc.}` until your length matches your declared length.\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -48,7 +48,7 @@ In helpers.cpp:
 ```
 
 ## Structs
-Structs are a data type which allow you to input multiple data types at once, effectively a 'package' of data. Unlike other data types, structs are defined within header files. To write the definition, we write `struct [name] = {[data type] [name] = [optional default], [data type] [name] = [optional default], etc.};`
+Structs are a data type which allow you to input multiple data types at once, effectively a 'package' of data. Unlike other data types, structs are defined within header files. To write the definition, we write `struct [name] = {[data type] [name] = [optional default], [data type] [name] = [optional default], etc.}`
 **Examples:**
 ```cpp
 In helpers.hpp:

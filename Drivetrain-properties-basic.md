@@ -27,8 +27,6 @@ In globals.cpp file:
     pros::MotorGroup drivetrainLeft({2,3,5}, pros::v5::MotorGearset::green);
     pros::MotorGroup drivetrainRight({4,9,11}, pros::v5::MotorGearset::green);
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Explanation:** This is where we can define our drivetrain. The `{2,3}`/`{2,3,5}` are the lists of ports for the motors in the drivetrain. The `pros::v5::MotorGearset::green` part is telling the computer what gear cartridge you're using for your drivetrain.\
-\
 We're not done, though! Motors on opposite sides of your drivetrain need to spin in the same direction (both spinning forwards should move your drivetrain forward), if your motors on the left are oriented the same and motors on the right are oriented the same, they would be `{1,2}`/`{1,2,3}` and `{-3,-4}`/`{-4,-5,-6}` respectively. A negative number for a port number means inverted, forward becomes backward and vice versa. When we test it in a moment, if the drivetrain drives incorrectly, that's okay! Just change the negative/positive ports until it begins working, you should be able to figure out which should be negative and positive by talking to your builder and experimenting. Some examples are the following:\
 **1. 4-motor drivetrain with motors facing opposite ways**
 ```cpp

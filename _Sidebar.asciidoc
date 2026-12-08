@@ -64,9 +64,10 @@
 .Classes and objects:
 [%collapsible]
 =====
-* link:Classes-and-objects[Classes and objects page]
-* link:Classes-and-objects#Classes[Classes]
-* link:Classes-and-objects#Objects[Objects]
+* link:User-defined-types-and-namespaces[Classes and objects page]
+* link:User-defined-types-and-namespaces#Classes[Classes]
+* link:User-defined-types-and-namespaces#Objects[Objects]
+* link:User-defined-types-and-namespaces#Namespaces[Namespaces]
 =====
 .Operators and accessors:
 [%collapsible]

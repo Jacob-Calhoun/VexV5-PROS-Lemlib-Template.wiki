@@ -1,5 +1,5 @@
 ## Booleans 
-Booleans are the simplest data type. They store `true` or `false`. They can be extremely useful for making code more readable and simplifying large operations. When using booleans, they can be declared in our header file by writing `extern bool [name];`, they can then be initiliazed in the coding file by writing `[name] = [true/false];`.\
+Booleans are the simplest data type. They store `true` or `false`. They can be extremely useful for making code more readable and simplifying large operations. When using booleans, they can be declared in our header file by writing `extern bool [name]`, they can then be initiliazed in the coding file by writing `[name] = [true/false]`.\
 **Examples:**
 ```cpp
 In helpers.hpp: 
@@ -12,7 +12,7 @@ In helpers.cpp:
 ```
 
 ## Integers 
-Integers are a data type which stores an integer value. They are declared in our header file using `extern int [name];`, they can then be initiliazed in the coding file by writing `[name] = [integer];`.\
+Integers are a data type which stores an integer value. They are declared in our header file using `extern int [name]`, they can then be initiliazed in the coding file by writing `[name] = [integer]`.\
 **Examples:**
 ```cpp
 In helpers.hpp: 
@@ -25,7 +25,7 @@ In helpers.cpp:
 ```
 
 ## Doubles 
-Doubles are a data type which stores a number, non-integer or integer. They are declared in our header file by writing `extern double [name];`, they can then be initiliazed in the coding file by writing `[name] = [number];`.\
+Doubles are a data type which stores a number, non-integer or integer. They are declared in our header file by writing `extern double [name]`, they can then be initiliazed in the coding file by writing `[name] = [number]`.\
 **Examples:**
 ```cpp
 In helpers.hpp: 
@@ -38,7 +38,7 @@ In helpers.cpp:
 ```
 
 ## Chararacters
-Characters are a data type which stores a single character. They are declared in the header file by writing `extern char [name];`, they can then be initiliazed in the coding file by writing `[name] = '[character]';`\
+Characters are a data type which stores a single character. They are declared in the header file by writing `extern char [name]`, they can then be initiliazed in the coding file by writing `[name] = '[character]'`\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -51,7 +51,7 @@ In helpers.cpp:
 ```
 
 ## Strings
-Strings are a data type which stores a piece of text. They are declared in the header file by writing `extern std::string [name];`, they can then be initiliazed in the coding file by writing `[name] = "[text]";`\
+Strings are a data type which stores a piece of text. They are declared in the header file by writing `extern std::string [name]`, they can then be initiliazed in the coding file by writing `[name] = "[text]"`\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -64,7 +64,7 @@ In helpers.cpp:
 ```
 
 ## References
-References are a data type which refers to another data type with its own name. References, though, are different from other data types in two main ways. References cannot be declared, only initialized and redefined. Furthermore, the definition is written in either the header or coding file depending on the use-case of the reference. Defining within either file is written as `[data type]& [name] = [variable of same data type];`\
+References are a data type which refers to another data type with its own name. References, though, are different from other data types in two main ways. References cannot be declared, only initialized and redefined. Furthermore, the definition is written in either the header or coding file depending on the use-case of the reference. Defining within either file is written as `[data type]& [name] = [variable of same data type]`\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -78,7 +78,7 @@ In helpers.cpp:
 ```
 
 ## Pointers
-Pointers are a data type which stores the address of another data type. Whenever they store no address, we point them to nothing by setting the pointer value to `nullptr`. Due to the adversity of pointers, there are a few ways which they can be first initialized. Sometimes they are initialized in header files, sometimes declared and later initialized in coding files, sometimes both occur within the coding file. Declarations are written as `[data type]* [name];` with the initialization being written as `[name] = &[variable of same data type]`.\
+Pointers are a data type which stores the address of another data type. Whenever they store no address, we point them to nothing by setting the pointer value to `nullptr`. Due to the adversity of pointers, there are a few ways which they can be first initialized. Sometimes they are initialized in header files, sometimes declared and later initialized in coding files, sometimes both occur within the coding file. Declarations are written as `[data type]* [name]` with the initialization being written as `[name] = &[variable of same data type]`.\
 **Examples:**
 ```cpp
 In helpers.hpp:
