@@ -211,7 +211,7 @@ In helpers.cpp:
 ```
 
 ## Increment operator (++)
-The increment operator is used to increase a variable's value by 1. It can be placed before or after a variable. When placed before a variable (prefix), the variable is incremented before its value is used. When placed after a variable (postfix), its original value is used before it is incremented.\
+The increment operator is used to increase a variable's value by 1. It can be placed before or after a variable. When placed before a variable (prefix), the variable is incremented before its value is used. When placed after a variable (postfix), its original value is used before it is incremented. It can also be standalone to increment the value by 1.\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -227,6 +227,8 @@ In helpers.cpp:
 
     newSpeed = ++motorSpeed;     // Adds 1 to motorSpeed, then sets newSpeed to motorSpeed
     // newSpeed is equal to 52, motorSpeed is equal to 52
+
+    motorSpeed++;     // Adds 1 to motorSpeed, making it 53
 ```
 
 ## Subtraction operator (-)
@@ -247,7 +249,7 @@ In helpers.cpp:
 ```
 
 ## Decrement operator (--)
-The decrement operator is used to decrease a variable's value by 1. It can be placed before or after a variable. When placed before a variable (prefix), the variable is decremented before its value is used. When placed after a variable (postfix), its original value is used before it is decremented.\
+The decrement operator is used to decrease a variable's value by 1. It can be placed before or after a variable. When placed before a variable (prefix), the variable is decremented before its value is used. When placed after a variable (postfix), its original value is used before it is decremented. It can also be standalone to decrement the value by 1.\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -258,11 +260,13 @@ In helpers.cpp:
     int motorSpeed = 50;     // Initializes motorSpeed as 50
     int newSpeed = motorSpeed;     // Initializes newSpeed as motorSpeed
 
-    newSpeed = motorSpeed--;     // Sets newSpeed to motorSpeed, then subtracts 1 to motorSpeed
+    newSpeed = motorSpeed--;     // Sets newSpeed from motorSpeed, then subtracts 1 to motorSpeed
     // newSpeed is equal to 50, motorSpeed is equal to 49
 
-    newSpeed = --motorSpeed;     // Subtracts 1 to motorSpeed, then sets newSpeed to motorSpeed
+    newSpeed = --motorSpeed;     // Subtracts 1 from motorSpeed, then sets newSpeed to motorSpeed
     // newSpeed is equal to 48, motorSpeed is equal to 48
+
+    motorSpeed--;     // Subtracts 1 from motorSpeed, making it 47
 ```
 
 ## Multiplication operator (*)
