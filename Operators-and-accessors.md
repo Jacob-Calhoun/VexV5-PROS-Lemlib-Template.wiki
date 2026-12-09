@@ -20,6 +20,29 @@ In main.cpp:
         goodMotorTemperature = motorTemperature;     // Gives an error because constant cannot be changed
     }
 ```
+## Addition assignment operator (+=)
+The addition assignment operator is a useful shorthand for adding a value to a variable. Rather than writing `var = var + value` we can simply write `var += value`.
+```cpp
+In helpers.hpp:
+    extern int timer;     // Declares an int named timer
+
+In helpers.cpp:
+    int timer = 0;     // Initializes timer as 0
+    timer += 15;      // Adds 15 to timer, making it 15
+    timer += 50;     // Adds 50 to timer, making it 65
+```
+
+## Subtraction assignment operator (-=)
+The subtraction assignment operator is a useful shorthand for subtracting a value from a variable. Rather than writing `var = var - value` we can simply write `var -= value`.
+```cpp
+In helpers.hpp:
+    extern int countdown;     // Declares an int named countdown
+
+In helpers.cpp:
+    int countdown = 60;     // Initializes timer as 60
+    countdown -= 13;      // Subtracts 13 from countdown, making it 47
+    countdown -= 25;     // Subtracts 25 from countdown, making it 22
+```
 
 ## Equality operator (==)
 The equality operator is used to make a comparison between two expressions, asking if they are equal. If the compared expressions are equal, it returns true, else it returns false. Equality operators can be stacked using and/or operators. They are mostly used within conditional statements.\
@@ -68,6 +91,7 @@ In helpers.cpp:
         motorRightSpeed = true;     // Sets motorRightSpeed to true
     }
 ```
+
 ## Greater than operator (>)
 The greater than operator is used to make a comparison between two expressions, asking if the left side is greater than the right. If the left is greater, it returns true, else it returns false. The greater than operator can only be used for numerical data types. The operator can be stacked using and/or operators.\
 **Examples:**
@@ -93,6 +117,7 @@ In helpers.cpp:
         motorMotorTooFast = false;     // Sets motorTooFast to false
     }
 ```
+
 ## Greater than equal to operator (>=)
 The greater than or equal to operator is used to make a comparison between two expressions, asking if the left side is greater than or equal to the right. If the left side is greater than or equal to the right, it returns true, else it returns false. The operator can be combined with and/or operators to compare multiple expressions.\
 **Examples:**
@@ -184,6 +209,7 @@ In helpers.cpp:
 
     motorSpeed = motorSpeed + 10;     // Increases motorSpeed by 10, resulting in 60
 ```
+
 ## Increment operator (++)
 The increment operator is used to increase a variable's value by 1. It can be placed before or after a variable. When placed before a variable (prefix), the variable is incremented before its value is used. When placed after a variable (postfix), its original value is used before it is incremented.\
 **Examples:**
@@ -202,6 +228,7 @@ In helpers.cpp:
     newSpeed = ++motorSpeed;     // Adds 1 to motorSpeed, then sets newSpeed to motorSpeed
     // newSpeed is equal to 52, motorSpeed is equal to 52
 ```
+
 ## Subtraction operator (-)
 The subtraction operator is used to subtract one expression from another. It returns the difference between the left expression and the right expression. It can be used with numerical data types and can be combined with other arithmetic operators.\
 **Examples:**
@@ -290,6 +317,7 @@ In helpers.cpp:
         motorMoving = false;
     }
 ```
+
 ## And operator (&&)
 The and operator is used to combine two or more boolean expressions. It returns true only if all expressions are true. If even one expression is false, it returns false. It is commonly used within conditional statements to require multiple conditions to be met.\
 **Examples:**
@@ -348,6 +376,7 @@ In helpers.cpp:
     int motor3Speed = 0;     // Initializes motor3Speed as 0
     int* desiredMotorSpeed = &motor1Speed;     // Initializes desiredMotorSpeed with motor1Speed's address
 ```
+
 ## Dereference operator (*)
 The dereference operator is used to retrieve the value at a memory location. They are normally used when working with pointers. To call it, simply put an asterisk (*) before the data type.\
 **Examples:**
@@ -367,6 +396,7 @@ In helpers.cpp:
         *desiredMotorSpeed = 10;     // Reassigns the value at desiredMotorSpeed's address to 10
     }
 ```
+
 ## Member access operator (.)
 The member access operator is used to access variables and functions within a member or struct. Using it follows the format of `[member or struct name].[variable name]` or `[member or struct name].[function name](function parameters)`.\
 **Examples:**
@@ -464,6 +494,7 @@ In helpers.cpp:
     MotorControl::move();     // Scope resolution looks inside MotorControl for a move function
     int speed = MotorControl::motorSpeed;     // Scope resolution looks inside MotorControl for a motorSpeed variable
 ```
+
 ## Indexing operator ([])
 The indexing operator is used to access or modify individual elements within an array or other indexable data structures. It uses an index inside square brackets ([]) to specify which element we want to access.\
 **Examples:**
