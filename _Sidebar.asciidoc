@@ -5,11 +5,23 @@
 * link:Linux-installation-instructions[Installation steps for Linux]
 
 == Things to know:
-=== Libraries you’ll use:
-* link:Used-libraries[Libraries you'll use]
+.Used libraries:
+[%collapsible]
+====
+* link:Used-libraries[Used libraries page]
+* link:Used-libraries#Motor-brake-modes-library[Motor brake modes]
+* link:Used-libraries#Pros-controller-button-library[Pros controller buttons]
+* link:Used-libraries#Button-press-types-library[Button press type]
+* link:Used-libraries#Tracking-wheels-library[Tracking wheels]
+====
 
-=== Functions you’ll use:
-* link:Used-functions[Functions you'll use]
+.Used functions:
+[%collapsible]
+====
+* link:Used-functions[Used functions page]
+* link:Used-functions#motormove-function[motor.move function]
+* link:Used-functions#motorGroupmove-function[motorGroup.move function]
+====
 
 === Downloading code:
 * link:Downloading-code-in-terminal[Terminal download instructions]
