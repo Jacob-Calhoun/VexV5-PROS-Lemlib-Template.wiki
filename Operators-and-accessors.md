@@ -114,7 +114,7 @@ In helpers.cpp:
     if (motorSpeed > 75) {     // Compares motorSpeed to 75, returns true in this case
         motorTooFast = true;     // Sets motorTooFast to true
     } else {     // Runs if the conditional statement returns as false
-        motorMotorTooFast = false;
+        motorTooFast = false;
     }
 ```
 
@@ -144,7 +144,7 @@ In helpers.cpp:
 ```
 
 ## Less than operator (<)
-The less than or equal to operator is used to make a comparison between two expressions, asking if the left side is smaller than or equal to the right. If the left side is smaller than or equal to the right, it returns true, else it returns false. The operator can be combined with and/or operators to compare multiple expressions.\
+The less than to operator is used to make a comparison between two expressions, asking if the left side is smaller than or equal to the right. If the left side is smaller than or equal to the right, it returns true, else it returns false. The operator can be combined with and/or operators to compare multiple expressions.\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -288,7 +288,7 @@ In helpers.cpp:
 ```
 
 ## Division operator (/)
-The division operator is used to divide the left expression by the right expression. It returns the quotient of the two expressions. It can be used with numerical data types and can be combined with other arithmetic operators.\
+The division operator is used to divide the left expression by the right expression. It returns the quotient of the two expressions. It can be used with numerical data types and can be combined with other arithmetic operators. Division can come in two methods: integer division and division. If both values of the division operation are integers, the division will be rounded down rather than including the decimal. To avoid this issue, you can run `static_cast<double>` on one of the variables, if it's a constant then simply add `.0` to the end.\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -299,9 +299,16 @@ In helpers.cpp:
     int motorSpeed = 100;           // Initializes motorSpeed as 100
     int speedDivider = 4;           // Initializes speedDivider as 4
 
-    int totalSpeed = motorSpeed / speedDivider; // Divides both values, resulting in 25
+    int totalSpeed = motorSpeed / speedDivider;     // Divides both values, resulting in 25
+    speedDivider = 3;
+    int totalSpeed = motorSpeed / speedDivider;     // Divides both values as integers, resulting in 33
+    int totalSpeed = static_cast<double>(motorSpeed) / speedDivider;     // Divides both values with static cast double, resulting in 33.33...
 
     motorSpeed = motorSpeed / 2;    // Divides motorSpeed by 2, resulting in 50
+    motorSpeed = 100;
+    motorSpeed = motorSpeed / 40;     // Divides motorSpeed by 40, resulting in 2
+    motorSpeed = 100;
+    motorSpeed = motorSpeed / 40.0;     // Divides motorSpeed by 40.0, resulting in 2.5
 ```
 
 ## Not operator (!)
@@ -354,11 +361,11 @@ In helpers.cpp:
     int motorSpeed = 25;             // Initializes motorSpeed as 25
     bool motorMoving = false;        // Initializes motorMoving as false
 
-    if (motorSpeed > 50 || motorMoving) { // Returns false because both conditions are false
+    if (motorSpeed > 50 || motorMoving) {     // Returns false because both conditions are false
         motorSpeed = 100;
     }
 
-    if (motorSpeed > 50 || !motorMoving) { // Returns true because !motorMoving is true
+    if (motorSpeed > 50 || !motorMoving) {     // Returns true because !motorMoving is true
         motorSpeed = 75;
     }
 ```
@@ -381,7 +388,7 @@ In helpers.cpp:
 ```
 
 ## Dereference operator (*)
-The dereference operator is used to retrieve the value at a memory location. They are normally used when working with pointers. To call it, simply put an asterisk (*) before the data type.\
+The dereference operator is used to retrieve the value at a memory location. They are normally used when working with pointers. To call it, simply put an asterisk (*) before the pointer.\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -401,7 +408,7 @@ In helpers.cpp:
 ```
 
 ## Member access operator (.)
-The member access operator is used to access variables and functions within a member or struct. Using it follows the format of `[member or struct name].[variable name]` or `[member or struct name].[function name](function parameters)`.\
+The member access operator is used to access variables and functions belonging to an object, class instance, or structure. Using it follows the format of `[member or struct name].[variable name]` or `[member or struct name].[function name](function parameters)`.\
 **Examples:**
 ```cpp
 In globals.hpp:
@@ -409,7 +416,7 @@ In globals.hpp:
         public:     // Tells the computer that these things can be called from outside the class
             int portNumber;     // Declares an integer named portNumber
             double motorPosition;     // Declares a double named motorPosition
-            double motorSpeed = 0;     // Initialized a double named motorSpeed
+            double motorSpeed = 0;     // Initializes a double named motorSpeed
 
             void move(int velocity) {
                 // Code would be here to make motor move
@@ -428,7 +435,7 @@ In globals.hpp:
         
         private:     // Tells the computer that these things cannot be called from outside the class
             int maxSpeed = 100;     // Initializes a private integer named maxSpeed
-            int minSpeed = 0;     // Initialized a private integer named minSpeed
+            int minSpeed = 0;     // Initializes a private integer named minSpeed
     };
 
     extern Motor intake;     // Declares a motor named intake
@@ -481,7 +488,7 @@ In helpers.cpp:
 ```
 
 ## Scope resolution operator (::)
-The scope resolution operator serves to guide the computer on which namespace is being used. It can be called by writing `[namespace]::[name of accessed thing]`.\
+The scope resolution operator is used to specify the scope in which a variable, function, or other declaration belongs. It is commonly used to access members of namespaces. It can be called by writing `[namespace]::[name of accessed thing]`.\
 **Examples:**
 ```cpp
 In helpers.hpp:
@@ -504,8 +511,8 @@ The indexing operator is used to access or modify individual elements within an 
 ```cpp
 In helpers.hpp:
     int motorSpeeds[3] = {20, 50, 100};     // Initializes an int array named motorSpeeds
-    extern int firstMotorSpeed;     // Declares an int named firstMotorSpeed
-    extern int secondMotorSpeed;     // Declares an int named secondMotorSpeed
+    extern int firstMotorSpeed;     // Declares an integer named firstMotorSpeed
+    extern int secondMotorSpeed;     // Declares an integer named secondMotorSpeed
 
 In helpers.cpp:
     int firstMotorSpeed = motorSpeeds[0];   // Returns 20
