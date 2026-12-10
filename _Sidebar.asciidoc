@@ -6,10 +6,10 @@
 
 == Things to know:
 === Libraries you’ll use:
-* link:Libraries-youll-use[Libraries you'll use]
+* link:Used-libraries[Libraries you'll use]
 
 === Functions you’ll use:
-* link:Functions-youll-use[Functions you'll use]
+* link:Used-functions[Functions you'll use]
 
 === Downloading code:
 * link:Downloading-code-in-terminal[Terminal download instructions]
