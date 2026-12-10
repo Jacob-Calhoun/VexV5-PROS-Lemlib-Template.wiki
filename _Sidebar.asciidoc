@@ -21,6 +21,7 @@
 * link:Used-functions[Used functions page]
 * link:Used-functions#motormove-function[motor.move function]
 * link:Used-functions#motorGroupmove-function[motorGroup.move function]
+* link:Used-functions#motorset_brake_mode-function[motor.set_brake_mode function]
 ====
 
 === Downloading code:
