@@ -37,7 +37,6 @@
 * link:Downloading-code-in-terminal[Terminal download instructions]
 
 == Template instructions:
-=== Basic documentation:
 .Basic template instructions:
 [%collapsible]
 ====
@@ -47,13 +46,15 @@
 * link:Pneumatics-basic[Pneumatics instructions]
 ====
 
-=== Advanced documentation: 
-.Programming fundamentals:
+.Advanced documentation:
 [%collapsible]
 ====
-.Basic syntax:
+.Programming fundamentals:
 [%collapsible]
 =====
+.Basic syntax:
+[%collapsible]
+======
 * link:Syntax[Syntax page]
 * link:Syntax#Files[Files]
 * link:Syntax#Variables[Variables]
@@ -61,10 +62,10 @@
 * link:Syntax#Initializations[Initializations]
 * link:Syntax#Definitions[Definitions]
 * link:Syntax#Namespaces[Namespaces]
-=====
+======
 .Data types:
 [%collapsible]
-=====
+======
 * link:Data-types[Data types page]
 * link:Data-types#Booleans[Booleans]
 * link:Data-types#Integers[Integers]
@@ -75,26 +76,26 @@
 * link:Data-types#Pointers[Pointers]
 * link:Data-types#Constants[Constants]
 * link:Data-types#Optionals[Optionals]
-=====
+======
 .Data structures:
 [%collapsible]
-=====
+======
 * link:Data-structures[Data structures page]
 * link:Data-structures#Arrays[Arrays]
 * link:Data-structures#Vectors[Vectors]
 * link:Data-structures#Structs[Structs]
-=====
+======
 .Classes and objects:
 [%collapsible]
-=====
+======
 * link:User-defined-types-and-namespaces[Classes and objects page]
 * link:User-defined-types-and-namespaces#Classes[Classes]
 * link:User-defined-types-and-namespaces#Objects[Objects]
 * link:User-defined-types-and-namespaces#Namespaces[Namespaces]
-=====
+======
 .Operators and accessors:
 [%collapsible]
-=====
+======
 * link:Operators-and-accessors[Operators and accessors page]
 * link:Operators-and-accessors#Assignment-operator[Assignment operator (=)]
 * link:Operators-and-accessors#Equality-operator[Equality operator (==)]
@@ -118,13 +119,13 @@
 * link:Operators-and-accessors#Member-access-through-pointer-operator[Member access through pointer operator (\->)]
 * link:Operators-and-accessors#Scope-resolution-operator[Scope resolution operator (::)]
 * link:Operators-and-accessors#Indexing-operator[Indexing operator ([\])]
-=====
+======
 .Functions:
 [%collapsible]
-=====
+======
 * link:Functions[Functions page]
+======
 =====
-====
 
 .Advanced template instructions:
 [%collapsible]
