@@ -42,8 +42,11 @@ Okay so right now we need the following things:
 * link:Used-functions#prosdelay-function[pros::delay function]
 ====
 
-== Downloading code:
+.Downloading code:
+[%collapsible]
+====
 * link:Downloading-code-in-terminal[Terminal download instructions]
+====
 
 == Template instructions:
 .Basic documentation:
