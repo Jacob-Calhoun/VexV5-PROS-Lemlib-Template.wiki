@@ -22,6 +22,15 @@
 * link:Used-functions#motormove-function[motor.move function]
 * link:Used-functions#motorGroupmove-function[motorGroup.move function]
 * link:Used-functions#motorset_brake_mode-function[motor.set_brake_mode function]
+* link:Used-functions#motorGroupset_brake_mode-function[motorGroup.set_brake_mode function]
+* link:Used-functions#motorbrake-function[motor.brake function]
+* link:Used-functions#motorGroupbrake-function[motorGroup.brake function]
+* link:Used-functions#buttonStatus-function[buttonstatus function]
+* link:Used-functions#chassissetPose-function[chassis.setPose function]
+* link:Used-functions#chassismoveToPoint-function[chassis.moveToPoint function]
+* link:Used-functions#chassismoveToPose-function[chassis.moveToPose function]
+* link:Used-functions#chassisturnToHeading-function[chassis.turnToHeading function]
+* link:Used-functions#prosdelay-function[pros::delay function]
 ====
 
 === Downloading code:
