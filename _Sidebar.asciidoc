@@ -37,7 +37,7 @@
 * link:Downloading-code-in-terminal[Terminal download instructions]
 
 == Template instructions:
-.Basic template instructions:
+.Basic documentation:
 [%collapsible]
 ====
 * link:Drivetrain-properties-basic[Drivetrain instructions]
@@ -129,12 +129,12 @@
 
 .Advanced template instructions:
 [%collapsible]
-====
+=====
 * link:Drivetrain-properties-advanced[Drivetrain instructions]
 * link:Motors-advanced[Motor instructions]
 * link:Motorgroups-advanced[Motor group instructions]
 * link:Pneumatics-advanced[Pneumatics instructions]
-====
+=====
 ====
 
 == Extras:
