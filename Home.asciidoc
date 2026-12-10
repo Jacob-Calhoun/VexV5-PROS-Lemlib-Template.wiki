@@ -11,20 +11,42 @@ Okay so right now we need the following things:
 
 == Installation instructions:
 * link:Windows-installation-instructions[Installation steps for Windows]
+* link:Linux-installation-instructions[Installation steps for Linux]
 
 == Things to know:
-=== Libraries you’ll use:
-* link:Libraries-you'll-use[Libraries you'll use]
+.Used libraries:
+[%collapsible]
+====
+* link:Used-libraries[Used libraries page]
+* link:Used-libraries#Motor-brake-modes-library[Motor brake modes]
+* link:Used-libraries#Pros-controller-button-library[Pros controller buttons]
+* link:Used-libraries#Button-press-types-library[Button press type]
+* link:Used-libraries#Tracking-wheels-library[Tracking wheels]
+====
 
-=== Functions you’ll use:
-* link:Functions-you'll-use[Functions you'll use]
+.Used functions:
+[%collapsible]
+====
+* link:Used-functions[Used functions page]
+* link:Used-functions#motormove-function[motor.move function]
+* link:Used-functions#motorGroupmove-function[motorGroup.move function]
+* link:Used-functions#motorset_brake_mode-function[motor.set_brake_mode function]
+* link:Used-functions#motorGroupset_brake_mode-function[motorGroup.set_brake_mode function]
+* link:Used-functions#motorbrake-function[motor.brake function]
+* link:Used-functions#motorGroupbrake-function[motorGroup.brake function]
+* link:Used-functions#buttonStatus-function[buttonstatus function]
+* link:Used-functions#chassissetPose-function[chassis.setPose function]
+* link:Used-functions#chassismoveToPoint-function[chassis.moveToPoint function]
+* link:Used-functions#chassismoveToPose-function[chassis.moveToPose function]
+* link:Used-functions#chassisturnToHeading-function[chassis.turnToHeading function]
+* link:Used-functions#prosdelay-function[pros::delay function]
+====
 
-=== Downloading code:
+== Downloading code:
 * link:Downloading-code-in-terminal[Terminal download instructions]
 
 == Template instructions:
-=== Basic documentation:
-.Basic template instructions:
+.Basic documentation:
 [%collapsible]
 ====
 * link:Drivetrain-properties-basic[Drivetrain instructions]
@@ -33,13 +55,15 @@ Okay so right now we need the following things:
 * link:Pneumatics-basic[Pneumatics instructions]
 ====
 
-=== Advanced documentation: 
-.Programming fundamentals:
+.Advanced documentation:
 [%collapsible]
 ====
-.Basic syntax:
+.Programming fundamentals:
 [%collapsible]
 =====
+.Basic syntax:
+[%collapsible]
+======
 * link:Syntax[Syntax page]
 * link:Syntax#Files[Files]
 * link:Syntax#Variables[Variables]
@@ -47,10 +71,10 @@ Okay so right now we need the following things:
 * link:Syntax#Initializations[Initializations]
 * link:Syntax#Definitions[Definitions]
 * link:Syntax#Namespaces[Namespaces]
-=====
+======
 .Data types:
 [%collapsible]
-=====
+======
 * link:Data-types[Data types page]
 * link:Data-types#Booleans[Booleans]
 * link:Data-types#Integers[Integers]
@@ -61,28 +85,34 @@ Okay so right now we need the following things:
 * link:Data-types#Pointers[Pointers]
 * link:Data-types#Constants[Constants]
 * link:Data-types#Optionals[Optionals]
-=====
+======
 .Data structures:
 [%collapsible]
-=====
+======
 * link:Data-structures[Data structures page]
 * link:Data-structures#Arrays[Arrays]
 * link:Data-structures#Vectors[Vectors]
 * link:Data-structures#Structs[Structs]
-=====
+======
 .Classes and objects:
 [%collapsible]
-=====
-* link:Classes-and-objects[Classes and objects page]
-* link:Classes-and-objects#Classes[Classes]
-* link:Classes-and-objects#Objects[Objects]
-=====
+======
+* link:User-defined-types-and-namespaces[Classes and objects page]
+* link:User-defined-types-and-namespaces#Classes[Classes]
+* link:User-defined-types-and-namespaces#Objects[Objects]
+* link:User-defined-types-and-namespaces#Namespaces[Namespaces]
+======
 .Operators and accessors:
 [%collapsible]
-=====
+======
 * link:Operators-and-accessors[Operators and accessors page]
 * link:Operators-and-accessors#Assignment-operator[Assignment operator (=)]
 * link:Operators-and-accessors#Equality-operator[Equality operator (==)]
+* link:Operators-and-accessors#Inequality-operator[Inequality operator (!=)]
+* link:Operators-and-accessors#Greater-than-operator[Greater than operator (>)]
+* link:Operators-and-accessors#Greater-than-equal-to-operator[Greater than equal to operator (>=)]
+* link:Operators-and-accessors#Less-than-operator[Less than operator (<)]
+* link:Operators-and-accessors#Less-than-equal-to-operator[Less than equal to operator (<=)]
 * link:Operators-and-accessors#Addition-operator[Addition operator (+)]
 * link:Operators-and-accessors#Increment-operator[Increment operator (++)]
 * link:Operators-and-accessors#Subtraction-operator[Subtraction operator (-)]
@@ -98,21 +128,22 @@ Okay so right now we need the following things:
 * link:Operators-and-accessors#Member-access-through-pointer-operator[Member access through pointer operator (\->)]
 * link:Operators-and-accessors#Scope-resolution-operator[Scope resolution operator (::)]
 * link:Operators-and-accessors#Indexing-operator[Indexing operator ([\])]
-=====
+======
 .Functions:
 [%collapsible]
-=====
+======
 * link:Functions[Functions page]
+======
 =====
-====
 
 .Advanced template instructions:
 [%collapsible]
-====
+=====
 * link:Drivetrain-properties-advanced[Drivetrain instructions]
 * link:Motors-advanced[Motor instructions]
 * link:Motorgroups-advanced[Motor group instructions]
 * link:Pneumatics-advanced[Pneumatics instructions]
+=====
 ====
 
 == Extras:
