@@ -18,7 +18,7 @@ In globals.cpp file:
 ```
 >Unlike the template, the Motor4 and Motor5 lines are missing, this is because we can delete them if they're not being used. However, the contrary is also true, if you require more than just 5 motors, you may create your own motors on new lines by copying the same format. Though, ensure that you delete every mention of the motor.
 
-Now let's give it a brake mode using the [motor.set_brake_mode function](#motorset_brake_mode-function), navigate to `main.cpp` and scroll until you find something like
+Now let's give it a brake mode using the [motor.set_brake_mode function](Used-functions#motorset_brake_mode-function), navigate to `main.cpp` and scroll until you find something like
 ```
 //Set encoder unit, brake mode, tare position, and zero position here
     Motor1.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
@@ -27,7 +27,7 @@ Now let's give it a brake mode using the [motor.set_brake_mode function](#motors
     Motor4.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
     Motor5.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
 ```
-We're going to rename `Motor1` to our chosen name and pick a new brake mode from the [brake modes library](Used-libraries#motorsetbrakemode-library), for our example, we'll pick one for each option (if you're following with your own choices, you can use any combination), so our new code will look like this:
+We're going to rename `Motor1` to our chosen name and pick a new brake mode from the [brake modes library](Used-libraries#Motor-brake-modes-library), for our example, we'll pick one for each option (if you're following with your own choices, you can use any combination), so our new code will look like this:
 ```
 //Set encoder unit, brake mode, tare position, and zero position here
     intake.set_brake_mode(pros::E_MOTOR_BRAKE_COAST);
