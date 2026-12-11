@@ -1,12 +1,5 @@
 # Define your drivetrain
-When opening your project, you should see files in the "src" and "include" folder dropdowns, these files will be where you do all your coding. Starting the project, we have to navigate to the proper files. Within the "include" dropdown, click on the `globals.hpp` file and look around.
->[!TIP]
->All of the .hpp files will be under the "include" dropdown, all of the .cpp files will be under the "src" dropdown.
-
-Near the top of this file, you should see a line like\
-`extern pros::MotorGroup drivetrainLeft;`\
-\
-Now navigate to the `globals.cpp` file, in there you should find\
+Within the `globals.cpp` file, there should be two lines similar to the following:\
 ```cpp
 pros::MotorGroup drivetrainLeft({1,1}, pros::v5::MotorGearset::green);
 pros::MotorGroup drivetrainRight({1,1}, pros::v5::MotorGearset::green);
