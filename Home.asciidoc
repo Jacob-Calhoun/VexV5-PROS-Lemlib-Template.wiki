@@ -48,10 +48,18 @@ Okay so right now we need the following things:
 * link:Downloading-code-in-terminal[Terminal download instructions]
 ====
 
+.General troubleshooting:
+[%collapsible]
+====
+* link:General-troubleshooting[General troubleshooting page]
+* link:General-troubleshooting#wires[Wire issues]
+====
+
 == Template instructions:
 .Basic documentation:
 [%collapsible]
 ====
+* link:Used-terms-basic[Terms used]
 * link:Drivetrain-properties-basic[Drivetrain instructions]
 * link:Motors-basic[Motor instructions]
 * link:Motorgroups-basic[Motor group instructions]
@@ -149,5 +157,5 @@ Okay so right now we need the following things:
 =====
 ====
 
-== Extras:
+== More reading:
 * link:#PID-explanation[PID explanation]
