@@ -43,7 +43,7 @@
 [%collapsible]
 ====
 * link:General-troubleshooting[General troubleshooting page]
-* link:General-troubleshooting#wires[Wire issues
+* link:General-troubleshooting#wires[Wire issues]
 ====
 
 == Template instructions:
