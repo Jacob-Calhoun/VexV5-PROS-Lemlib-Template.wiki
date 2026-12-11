@@ -39,6 +39,13 @@
 * link:Downloading-code-in-terminal[Terminal download instructions]
 ====
 
+.General troubleshooting:
+[%collapsible]
+====
+* link:General-troubleshooting[General troubleshooting page]
+* link:General-troubleshooting#wires[Wire issues
+====
+
 == Template instructions:
 .Basic documentation:
 [%collapsible]
@@ -141,5 +148,5 @@
 =====
 ====
 
-== Extras:
+== More reading:
 * link:#PID-explanation[PID explanation]
