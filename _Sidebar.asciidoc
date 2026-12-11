@@ -43,6 +43,7 @@
 .Basic documentation:
 [%collapsible]
 ====
+* link:Used-terms-basic[Terms used]
 * link:Drivetrain-properties-basic[Drivetrain instructions]
 * link:Motors-basic[Motor instructions]
 * link:Motorgroups-basic[Motor group instructions]
