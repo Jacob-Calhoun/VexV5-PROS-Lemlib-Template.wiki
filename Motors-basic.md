@@ -27,7 +27,7 @@ Now let's give it a brake mode using the [motor.set_brake_mode function](Used-fu
     Motor4.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
     Motor5.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
 ```
-We're going to rename `Motor1` to our chosen name and pick a new brake mode from the [brake modes library](Used-libraries#Motor-brake-modes-library), for our example, we'll pick one for each option (if you're following with your own choices, you can use any combination), so our new code will look like this:
+We're going to rename `Motor1` to our chosen name and pick a new brake mode from the [brake modes library](Used-libraries#Motor-brake-modes-library), for the example, its code would look like this:
 ```
 //Set encoder unit, brake mode, tare position, and zero position here
     intake.set_brake_mode(pros::E_MOTOR_BRAKE_COAST);
@@ -36,14 +36,14 @@ We're going to rename `Motor1` to our chosen name and pick a new brake mode from
     Motor4.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
     Motor5.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
 ```
-**Notice:** If you removed the definitions and declarations of some of these motors (like `Motor4` and `Motor5`), you would also need to remove their corresponding lines. In this case, the corresponding lines are setting the brake mode for the motor.\
-\
+>If you removed the definitions and declarations of some of these motors (like `Motor4` and `Motor5`), you would also need to remove their corresponding lines. In this case, the corresponding lines are setting the brake mode for the motor.\
+
 Now that we have all of this defined, let's test it! Find something in `main.cpp` that looks similar to the following:
 ```
 void opcontrol () {
     //temporary code
 ```
-Under the temporary code section, write `[your motor's name].move(127);`. This is using the [motor.move function](#motormove-function) to tell the computer to move your motor at full speed. Then we will write the [pros delay function](#prosdelay-function) `pros::delay(2500);` which tells the computer to wait 2.5 seconds before continuing to the next step. Finally, we can use the [motor.brake function](#motorbrake-function) by writing `[your motor's name].brake();`, this will tell the motor to brake using our newly selected brake option.\
+Under the temporary code section, write `[your motor's name].move(127);`, `pros::delay(2500);`, and `[your motor's name].brake();`.
 **Example:**
 ```
 void opcontrol() {
@@ -52,9 +52,7 @@ void opcontrol() {
         pros::delay(2500);
         intake.brake();
 ```
-Now download this by following the same [download instructions](#downloading-code) from before. Once done, run the code and click A to exit the autonomous selector, the motor should start spinning. If the motor spins for 2.5 seconds before stopping, you've properly declared, defined, and called a motor! If not, refer back to the above and check for any errors.\
-\
-**Note:** You can test your other motors doing the same thing, but for the sake of simplicity only one is shown.\
+Now download the code and run it, if the motor moves forward for 2.5 seconds and then stops, the code is working.\
 \
 **Final code for our example:**
 ```
