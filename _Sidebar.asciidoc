@@ -50,9 +50,18 @@
 .Basic documentation:
 [%collapsible]
 ====
-* link:Used-terms-basic[Terms used]
-* link:Drivetrain-properties-basic[Drivetrain instructions]
+* link:Used-terms-basic[Terms used page]
+* link:Drivetrain-properties-basic[Drivetrain instructions page]
+.Motor instructions
+[%collapsible]
+=====
 * link:Motors-basic[Motor instructions]
+* link:Motors-basic#Define-your-motors[Defining motors]
+* link:Motors-basic#Making-motor-helper-functions[Making motor helper functions]
+* link:Motors-basic#Writing-a-simple-program-inside-our-motor-helper-function[Writing a simple program inside motor helper functions]
+* link:Motors-basic#Defining-motor-controls[Defining motor controls]
+* link:Motors-basic#Defining-motor-speeds[Defining motor speeds]
+=====
 * link:Motorgroups-basic[Motor group instructions]
 * link:Pneumatics-basic[Pneumatics instructions]
 ====
