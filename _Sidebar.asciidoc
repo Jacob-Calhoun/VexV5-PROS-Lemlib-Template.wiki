@@ -63,8 +63,23 @@
 * link:Motors-basic#Defining-motor-controls[Defining motor controls]
 * link:Motors-basic#Defining-motor-speeds[Defining motor speeds]
 =====
-* link:Motorgroups-basic[Motor group instructions]
-* link:Pneumatics-basic[Pneumatics instructions]
+
+.Motor group instructions:
+[%collapsible]
+=====
+* link:Motorgroups-basic[Motor group instructions page]
+* link:Motorgroups-basic#Define-your-motorgroups[Defining motor groups]
+* link:Motorgroups-basic#Making-motor-group-helper-functions[Making motor group helper functions]
+* link:Motorgroups-basic#Writing-a-simple-program-inside-our-motor-group-helper[Writing a simple program inside motor group helper functions]
+* link:Motorgroups-basic#Defining-motor-group-controls[Defining motor group controls]
+* link:Motorgroups-basic#Defining-motor-group-speeds[Defining motor group speeds]
+=====
+
+.Pneumatic instructions:
+[%collapsible]
+=====
+* link:Pneumatics-basic[Pneumatics instructions page]
+=====
 ====
 
 .Advanced documentation:

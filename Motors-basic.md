@@ -16,7 +16,7 @@ In globals.cpp file:
     pros::Motor lift(-7, pros::v5::MotorGearset::blue);
     pros::Motor claw(12, pros::v5::MotorGearset::red);
 ```
->Unlike the template, the Motor4 and Motor5 lines are missing, this is because we can delete them if they're not being used. However, the contrary is also true, if you require more than just 5 motors, you may create your own motors on new lines by copying the same format. Though, ensure that you delete every mention of the motor.
+>The Motor4 and Motor5 lines are missing, this is because we can delete them if they're not being used. Ensure that you delete every mention of the motor, though. If you require more than just 5 motors, you may create your own motors on new lines by copying the same format.
 
 Now let's give it a brake mode using the [motor.set_brake_mode function](Used-functions#motorset_brake_mode-function), navigate to `main.cpp` and scroll until you find something like
 ```
@@ -34,7 +34,7 @@ We're going to rename `Motor1` to our chosen name and pick a new brake mode from
     lift.set_brake_mode(pros::E_MOTOR_BRAKE_HOLD);
     claw.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
 ```
->If you removed the definitions and declarations of some of these motors (like `Motor4` and `Motor5`), you would also need to remove their corresponding lines. In this case, the corresponding lines are setting the brake mode for the motor.\
+>If you removed the definitions and declarations of some of these motors (like `Motor4` and `Motor5`), you would also need to remove their corresponding lines. In this case, the corresponding lines are setting the brake mode for the motor.
 
 Now that we have all of this defined, let's test it! Find something in `main.cpp` that looks similar to the following:
 ```
@@ -87,7 +87,7 @@ Helper functions are extremely important. They allow us to tell the robot what t
 \
 Let's start by declaring a helper function. Navigate to `helpers.hpp` and find the line which says\
 `void motorHelper1(const bool forward, const bool backward, const float speed);`\
-Change the name of this helper function to something fitting for what your declared motor is going to do, something like `liftControls`,`clawControls`, or `intakeControls`. Then we need to make sure the parameters make sense, ask "does this motor move your part forward/backward, up/down, in/out, open/close, etc?" Once you've decided, change the names of `forward` and `backward` to match your function. Then navigate to `helpers.cpp` and find the line that looks like\
+Change the name of this helper function to something fitting for what your declared motor is going to do, something like `liftControls`,`clawControls`, or `intakeControls`. Then make sure the parameters make sense, ask "does this motor move your part forward/backward, up/down, in/out, open/close, etc?" Once you've decided, change the names of `forward` and `backward` to match your function. Then navigate to `helpers.cpp` and find the line that looks like\
 `void motorHelper1(const bool forward, const bool backward, const float speed) {`\
 Change the name from `motorHelper1` to match the name in your `helpers.hpp` folder, then change the `forward`/`backward` to the new names you picked in your `helpers.hpp`. Some examples are as follows:\
 **1. Lift system which moves up/down**
@@ -180,7 +180,7 @@ if (out) {
     return;
 }
 ```
-This is almost exactly the same, except now the code is asking about the `out` button and is spinning in the opposite direction (due to it being the negative speed value). Finally, what if it should brake when not being pressed? Under the other two block codes, we will write `intake.brake();`. The `return;` line avoids the braking command unless you're not pressing any button.\
+This is almost exactly the same, except now the code is asking about the `out` button and is spinning in the opposite direction (due to it being the negative speed value). Finally, what if it should brake when not being pressed? Under the other two block codes, write `[you motor's name].brake();`. The `return;` line avoids the braking command unless you're not pressing any button.\
 The final code for our example looks as follows:
 ```
 void intakeControls(const bool in, const bool out, const float speed) {
@@ -339,6 +339,8 @@ motorControls({
 });
 ```
 Now download it and test it! Does holding your first button move it forward/up/in and your second button moves it backward/down/out? If so, you've successfully coded a working helper function with defined controls!
+>[!NOTE]
+>If your forward/up/in goes backward/down/out, flip your motor group ports from negative to positive and positive to negative.
 
 But what if your motor intake is spinning too fast? How do we turn it down? Using the speedOptions struct we can set speeds other than the default 100%!\
 \
