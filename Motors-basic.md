@@ -16,7 +16,7 @@ In globals.cpp file:
     pros::Motor lift(-7, pros::v5::MotorGearset::blue);
     pros::Motor claw(12, pros::v5::MotorGearset::red);
 ```
->The Motor4 and Motor5 lines are missing, this is because we can delete them if they're not being used. Ensure that you delete every mention of the motor, though. If you require more than just 5 motors, you may create your own motors on new lines by copying the same format.
+>The `Motor4` and `Motor5` lines are missing, this is because we can delete them if they're not being used. Ensure that you delete every mention of the motor, though. If you require more than just 5 motors, you may create your own motors on new lines by copying the same format.
 
 Now let's give it a brake mode using the [motor.set_brake_mode function](Used-functions#motorset_brake_mode-function), navigate to `main.cpp` and scroll until you find something like
 ```cpp
