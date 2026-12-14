@@ -304,9 +304,9 @@ motorGroupControls({
     .NA2 = 127,
     .NA3 = 127
 });
-```cpp
-For now, we will only change `.NA1` and `.NA2`. Start by changing their names to match the same ones you typed out earlier, for our example our intake function would be:
 ```
+For now, we will only change `.NA1` and `.NA2`. Start by changing their names to match the same ones you typed out earlier, for our example our intake function would be:
+```cpp
 motorControls({
     //Controls options for motor groups
     //remove entire line for no control of said motor group
