@@ -56,7 +56,7 @@
 .Motor instructions:
 [%collapsible]
 =====
-* link:Motors-basic[Motor instructions]
+* link:Motors-basic[Motor instructions page]
 * link:Motors-basic#Define-your-motors[Defining motors]
 * link:Motors-basic#Making-motor-helper-functions[Making motor helper functions]
 * link:Motors-basic#Writing-a-simple-program-inside-our-motor-helper-function[Writing a simple program inside motor helper functions]
