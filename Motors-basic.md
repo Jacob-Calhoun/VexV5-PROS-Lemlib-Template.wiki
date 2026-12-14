@@ -385,7 +385,18 @@ In main.cpp:
 >For the example, the other template values (`options.NA3` through `options.NA12`) weren't needed, so they were removed from the code completely.
 
 ## Defining motor speeds
-Following similar steps as before, move back to the `helpers.hpp` file and find the `motorSpeedOptions` struct. Change `NA1` to be a name suitable for you, in the case of the example, a good name would be `intakeSpeed`. Now move to the `helpers.cpp` file and go to the `motorControls` function, inside of it is your function which still calls `speedOptions.NA1`, change `NA1` to your new name. For our example project, it will now look as follows:
+Following similar steps as before, move back to the `helpers.hpp` file and find the `motorSpeedOptions` struct, it looks similar to the following:
+```cpp
+    struct motorSpeedOptions {
+        double NA1 = 127;
+        double NA2 = 127;
+        double NA3 = 127;
+        double NA4 = 127;
+        double NA5 = 127;
+        double NA6 = 127;
+    };
+```
+Change `NA1` to be a name suitable for you, in the case of the example, a good name would be `intakeSpeed`. Now move to the `helpers.cpp` file and go to the `motorControls` function, inside of it is your function which still calls `speedOptions.NA1`, change `NA1` to your new name. For our example project, it will now look as follows:
 ```
 In helpers.hpp:
     struct motorSpeedOptions {
