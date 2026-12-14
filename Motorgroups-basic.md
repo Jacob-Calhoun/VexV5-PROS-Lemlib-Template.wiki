@@ -18,7 +18,7 @@ In globals.cpp file:
     pros::MotorGroup intakeGroup({-5,-10,13,17}, pros::v5::MotorGearset::green);
     pros::MotorGroup clawGroup({2,4,18}, pros::v5::MotorGearset::red);
 ```
->The MotorGroup4 and MotorGroup5 lines are missing, this is because we can delete them if they're not being used. Ensure ever mention of the motor group is deleted, though. If you require more than just 5 motors groups, you may create your own motors on new lines by copying the same format.
+>The `MotorGroup4` and `MotorGroup5` lines are missing, this is because we can delete them if they're not being used. Ensure ever mention of the motor group is deleted, though. If you require more than just 5 motors groups, you may create your own motors on new lines by copying the same format.
 
 Now let's give it a brake mode using the [motorGroup.set_brake_mode function](Used-functions#motorgroupset_brake_mode-function), navigate to `main.cpp` and scroll until you find something like:
 ```cpp
