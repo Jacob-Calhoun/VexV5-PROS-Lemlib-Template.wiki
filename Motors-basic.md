@@ -5,7 +5,7 @@ Change the motor's name from `Motor1` to something on your robot, try replacing 
 `pros::Motor Motor1(1, pros::v5::MotorGearset::green);`\
 This also follows the same format, but we only write a number like `1`/`-1` rather than `{1}`/`{-1}`. Continue on by changing the `Motor1` name to match whatever you wrote in your `globals.hpp` file and give it the port number to that part of your robot. Then make sure your motor gearset matches the motor cartridge you're using.\
 **Example:**
-```
+```cpp
 In globals.hpp file:
     extern pros::Motor intake;
     extern pros::Motor lift;
@@ -16,10 +16,10 @@ In globals.cpp file:
     pros::Motor lift(-7, pros::v5::MotorGearset::blue);
     pros::Motor claw(12, pros::v5::MotorGearset::red);
 ```
->The Motor4 and Motor5 lines are missing, this is because we can delete them if they're not being used. Ensure that you delete every mention of the motor, though. If you require more than just 5 motors, you may create your own motors on new lines by copying the same format.
+>The `Motor4` and `Motor5` lines are missing, this is because we can delete them if they're not being used. Ensure that you delete every mention of the motor, though. If you require more than just 5 motors, you may create your own motors on new lines by copying the same format.
 
 Now let's give it a brake mode using the [motor.set_brake_mode function](Used-functions#motorset_brake_mode-function), navigate to `main.cpp` and scroll until you find something like
-```
+```cpp
 //Set encoder unit, brake mode, tare position, and zero position here
     Motor1.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
     Motor2.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
@@ -28,7 +28,7 @@ Now let's give it a brake mode using the [motor.set_brake_mode function](Used-fu
     Motor5.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
 ```
 We're going to rename `Motor1` to our chosen name and pick a new brake mode from the [brake modes library](Used-libraries#Motor-brake-modes-library), for the example, its code would look like this:
-```
+```cpp
 //Set encoder unit, brake mode, tare position, and zero position here
     intake.set_brake_mode(pros::E_MOTOR_BRAKE_COAST);
     lift.set_brake_mode(pros::E_MOTOR_BRAKE_HOLD);
@@ -37,13 +37,13 @@ We're going to rename `Motor1` to our chosen name and pick a new brake mode from
 >If you removed the definitions and declarations of some of these motors (like `Motor4` and `Motor5`), you would also need to remove their corresponding lines. In this case, the corresponding lines are setting the brake mode for the motor.
 
 Now that we have all of this defined, let's test it! Find something in `main.cpp` that looks similar to the following:
-```
+```cpp
 void opcontrol () {
     //temporary code
 ```
 Under the temporary code section, write `[your motor's name].move(127);`, `pros::delay(2500);`, and `[your motor's name].brake();`.
 **Example:**
-```
+```cpp
 void opcontrol () {
     //temporary code
         intake.move(127);
@@ -53,7 +53,7 @@ void opcontrol () {
 Now download the code and run it, if the motor moves forward for 2.5 seconds and then stops, the code is working.\
 \
 **Final code for our example:**
-```
+```cpp
 In globals.hpp:
     extern pros::Motor intake;
     extern pros::Motor lift;
@@ -91,7 +91,7 @@ Change the name of this helper function to something fitting for what your decla
 `void motorHelper1(const bool forward, const bool backward, const float speed) {`\
 Change the name from `motorHelper1` to match the name in your `helpers.hpp` folder, then change the `forward`/`backward` to the new names you picked in your `helpers.hpp`. Some examples are as follows:\
 **1. Lift system which moves up/down**
-```
+```cpp
 In helpers.hpp:
     void liftControls(const bool up, const bool down, const float speed);
 
@@ -102,7 +102,7 @@ In helpers.cpp:
 ```
 \
 **2. Intake system which takes pieces in/out**
-```
+```cpp
 In helpers.hpp:
     void intakeControls(const bool in, const bool out, const float speed);
 
@@ -116,7 +116,7 @@ In helpers.cpp:
 Once you've finished that, scroll further down in your `helpers.cpp` file until you find the `motorControls` function, which should look like\
 `void motorControls(const struct motorControlOptions& options, const struct motorSpeedOptions& speedOptions) {`\
 Inside of it, there should be something similar to the following:
-```
+```cpp
 motorHelper1(
     buttonStatus(options.NA1),
     buttonStatus(options.NA2),
@@ -125,7 +125,7 @@ motorHelper1(
 ```
 This must be renamed to the same name as your new function, to do this, simply replace `motorHelper1` with your new function name. This will be where your function is called and soon will run a program. But for now, you've made a helper function!
 **Example:**
-```
+```cpp
 intakeControls(
     buttonStatus(options.NA1),
     buttonStatus(options.NA2),
@@ -134,7 +134,7 @@ intakeControls(
 ```
 \
 **Final code for our example:**
-```
+```cpp
 In helpers.hpp:
     void intakeControls(const bool in, const bool out, const float speed);
 
@@ -157,7 +157,7 @@ In helpers.cpp:
 
 ## Writing a simple program inside our motor helper function
 Since you've created the helper function, now you need to write code inside it. Look back at your function definition, it should currently look something like
-```
+```cpp
 void intakeControls(const bool in, const bool out, const float speed) {
 
 }
@@ -165,7 +165,7 @@ void intakeControls(const bool in, const bool out, const float speed) {
 >Yours may have different names, which is dependent on what the robot is doing.
 
 We're now going to add code here, let's start on a simple idea: We want a motor to spin forwards when you click the `in` button and backwards when we click the `out` button. Let's start this by writing our `in` conditional, we will write
-```
+```cpp
 if (in) {
     intake.move(speed);
     return;
@@ -174,7 +174,7 @@ if (in) {
 This code block simply tells the motor to move if the button is being pressed. The `return;` line tells the function to exit early, stopping any other code within the function from running for that iteration.\
 \
 Now the code must be mirrored for moving the intake out.
-```
+```cpp
 if (out) {
     intake.move(-speed);
     return;
@@ -182,7 +182,7 @@ if (out) {
 ```
 This is almost exactly the same, except now the code is asking about the `out` button and is spinning in the opposite direction (due to it being the negative speed value). Finally, what if it should brake when not being pressed? Under the other two block codes, write `[you motor's name].brake();`. The `return;` line avoids the braking command unless you're not pressing any button.\
 The final code for our example looks as follows:
-```
+```cpp
 void intakeControls(const bool in, const bool out, const float speed) {
     if (in) {
         intake.move(speed);
@@ -200,7 +200,7 @@ void intakeControls(const bool in, const bool out, const float speed) {
 Now you've written a simple program inside your helper function! But to make it run, we have to define motor controls.\
 \
 **Final code for our example:**
-```
+```cpp
 In helpers.cpp:
 void intakeControls(const bool in, const bool out, const float speed) {
     if (in) {
@@ -219,7 +219,7 @@ void intakeControls(const bool in, const bool out, const float speed) {
 
 ## Defining motor controls
 To begin, navigate to the `helpers.hpp` file and find this block of code:
-```
+```cpp
 struct motorControlOptions {
     /*
     Do NOT touch the assigned type   |           | change amount and  | do not change
@@ -240,7 +240,7 @@ struct motorControlOptions {
 };
 ```
 For our intake function, let's rename `NA1` and `NA2` to `intakeIn` and `intakeOut` respectively. Though, you can also make your own names. Our example code should look something like the following:
-```
+```cpp
 struct motorControlOptions {
     /*
     Do NOT touch the assigned type   |           | change amount and  | do not change
@@ -264,7 +264,7 @@ struct motorControlOptions {
 >Hint: `main.cpp` and `helpers.cpp` both have references to `NA1` through `NA6`.
 
 These will soon be our new controls for our intake helper function. To do this, move back to `helpers.cpp` and scroll down to the `motorControls` function, you should see something like:
-```
+```cpp
 void motorControls(const struct motorControlOptions& options, const struct motorSpeedOptions& speedOptions) {
     intakeControls(
         buttonStatus(options.NA1),
@@ -276,7 +276,7 @@ void motorControls(const struct motorControlOptions& options, const struct motor
 }
 ```
 Change the names of the two parameters from `options.NA1` and `options.NA2` to your newly chosen names. For our example project, it would look as follows:
-```
+```cpp
 void motorControls(const struct motorControlOptions& options, const struct motorSpeedOptions& speedOptions) {
     intakeControls(
         buttonStatus(options.intakeIn),
@@ -288,7 +288,7 @@ void motorControls(const struct motorControlOptions& options, const struct motor
 }
 ```
 You've now told your code which values to use through more clarified naming conventions! However, the controls haven't actually been defined yet. To do this, go your `main.cpp` file and scroll until you find the `motorControls` function in main, it should look as follows:
-```
+```cpp
 motorControls({
     //Controls options for motors
     //remove entire line for no control of said motor
@@ -307,7 +307,7 @@ motorControls({
 });
 ```
 For now, we will only change `.NA1` and `.NA2`. Start by changing their names to match the same ones you typed out earlier, for our example our intake function would be:
-```
+```cpp
 motorControls({
     //Controls options for motors
     //remove entire line for no control of said motor
@@ -324,7 +324,7 @@ motorControls({
 >Notice that the extra parameters were removed because they did nothing in the code
 
 Finally, we can assign controller buttons to these! To start, assign your first one to some [button](Used-libraries#pros-controller-button-library), for our example, we will assign `.intakeIn` to `pros::E_CONTROLLER_DIGITAL_UP` (the controller up-arrow) and `.intakeOut` will be assigned to `pros::E_CONTROLLER_DIGITAL_DOWN` (the controller down-arrow). Your final should look something like this:
-```
+```cpp
 motorControls({
     //Controls options for motors
     //remove entire line for no control of said motor
@@ -345,7 +345,7 @@ Now download it and test it! Does holding your first button move it forward/up/i
 But what if your motor intake is spinning too fast? How do we turn it down? Using the speedOptions struct we can set speeds other than the default 100%!\
 \
 **Final code for our example:**
-```
+```cpp
 In helpers.hpp:
     struct motorControlOptions {
         /*
@@ -385,8 +385,19 @@ In main.cpp:
 >For the example, the other template values (`options.NA3` through `options.NA12`) weren't needed, so they were removed from the code completely.
 
 ## Defining motor speeds
-Following similar steps as before, move back to the `helpers.hpp` file and find the `motorSpeedOptions` struct. Change `NA1` to be a name suitable for you, in the case of the example, a good name would be `intakeSpeed`. Now move to the `helpers.cpp` file and go to the `motorControls` function, inside of it is your function which still calls `speedOptions.NA1`, change `NA1` to your new name. For our example project, it will now look as follows:
+Following similar steps as before, move back to the `helpers.hpp` file and find the `motorSpeedOptions` struct, it looks similar to the following:
+```cpp
+    struct motorSpeedOptions {
+        double NA1 = 127;
+        double NA2 = 127;
+        double NA3 = 127;
+        double NA4 = 127;
+        double NA5 = 127;
+        double NA6 = 127;
+    };
 ```
+Change `NA1` to be a name suitable for you, in the case of the example, a good name would be `intakeSpeed`. Now move to the `helpers.cpp` file and go to the `motorControls` function, inside of it is your function which still calls `speedOptions.NA1`, change `NA1` to your new name. For our example project, it will now look as follows:
+```cpp
 In helpers.hpp:
     struct motorSpeedOptions {
         double intakeSpeed = 127;
@@ -404,7 +415,7 @@ In helpers.cpp:
     }
 ```
 Now, we need to set the speed. Go to `main.cpp` and find your motorControls code, it should look something like this:
-```
+```cpp
 motorControls({
     //Controls options for motors
     //remove entire line for no control of said motor
@@ -425,7 +436,7 @@ motorControls({
 ```
 Change `.NA1` to be your new name, in our case it will become `.intakeSpeed`. Now change 127 to be whatever speed you prefer. Now check if it builds and test it, if it works, you've successfully created a working helper function with customizable speed!
 **Final code for our example:**
-```
+```cpp
 In helpers.hpp:
     struct motorSpeedOptions {
         double intakeSpeed = 127;
