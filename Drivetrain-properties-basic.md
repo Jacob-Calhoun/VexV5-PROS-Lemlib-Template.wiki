@@ -1,5 +1,5 @@
 # Define your drivetrain
-Within the `globals.cpp` file, there should be two lines similar to the following:\
+Within the `globals.cpp` file, there should be two lines similar to the following:
 ```cpp
 pros::MotorGroup drivetrainLeft({1,1}, pros::v5::MotorGearset::green);
 pros::MotorGroup drivetrainRight({1,1}, pros::v5::MotorGearset::green);
