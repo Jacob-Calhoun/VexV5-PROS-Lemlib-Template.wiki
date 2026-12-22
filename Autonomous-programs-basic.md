@@ -3,7 +3,7 @@ For a robot to do an autonomous program, you'll need the following 3 sensors:
 1. An IMU
 2. A horizontal tracking wheel (wheel parallel to drivetrain wheels)
 3. A vertical tracking wheel (wheel perpendicular to drivetrain wheels)
-To start, your IMU should be placed flat and protected for best results. Then your tracking wheels must be placed firmly against the ground but able to smoothly roll with your robot (this is usually done through the use of rubber bands). Once these have been set up properly by your builder, we can define them. Move into the `globals.cpp` file and find the code that looks like this:
+To start, your IMU should be placed flat and protected for best results. Then your tracking wheels must be placed firmly against the ground but able to smoothly roll with your robot (this is usually done through the use of rubber bands). Once these have been set up properly, they have to be defined. Move into the `globals.cpp` file and find the code that looks like this:
 ```
 //Sensors
 	pros::Imu imu(1);

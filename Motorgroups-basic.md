@@ -72,7 +72,7 @@ In main.cpp:
         liftGroup.set_brake_mode(pros::E_MOTOR_BRAKE_HOLD);
         clawGroup.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
     
-    [Other code]
+    // [Other code]
 
     void opcontrol() {
         //temporary code
@@ -80,7 +80,7 @@ In main.cpp:
             pros::delay(2500);
             liftGroup.brake();
         
-        [Other code]
+        // [Other code]
     }
 ```
 
@@ -88,30 +88,30 @@ In main.cpp:
 Helper functions are extremely important. They allow us to tell the robot what to do and when. They also allow us to make code more legible and keep it sorted into nicer groupings which make bugs easier to spot and isolate.\
 \
 Let's start by declaring a helper function. Navigate to `helpers.hpp` and find the line which says\
-`void motorGroupHelper1(const bool forward, const bool backward, const float speed);`\
+`void motorGroupHelper1(const bool forward, const bool backward, const double speed);`\
 Change the name of this helper function to something fitting for what your declared motor group is going to do, something like `liftGroupControls`,`clawGroupControls`, or `intakeGroupControls`. Then make sure the parameters make sense, ask "does this motor group move your part forward/backward, up/down, in/out, open/close, etc?" Once you've decided, change the names of `forward` and `backward` to match your function. Then navigate to your `helpers.cpp` and find the line that looks like\
-`void motorGroupHelper1(const bool forward, const bool backward, const float speed) {`\
+`void motorGroupHelper1(const bool forward, const bool backward, const double speed) {`\
 \
 Change the name from `motorGroupHelper1` to match the name in your `helpers.hpp` folder, then change the `forward`/`backward` to the new names you picked in your `helpers.hpp`. Some examples are as follows:\
 **1. Lift system which moves up/down**
 ```cpp
 In helpers.hpp:
-    void liftGroupControls(const bool up, const bool down, const float speed);
+    void liftGroupControls(const bool up, const bool down, const double speed);
 
 In helpers.cpp:
-    void liftGroupControls(const bool up, const bool down, const float speed) {
-        [Code here]
+    void liftGroupControls(const bool up, const bool down, const double speed) {
+        // [Code here]
     }
 ```
 \
 **2. Intake system which takes pieces in/out**
 ```cpp
 In helpers.hpp:
-    void intakeGroupControls(const bool in, const bool out, const float speed);
+    void intakeGroupControls(const bool in, const bool out, const double speed);
 
 In helpers.cpp:
-    void intakeGroupControls(const bool in, const bool out, const float speed) {
-        [Future code here]
+    void intakeGroupControls(const bool in, const bool out, const double speed) {
+        // [Code here]
     }
 ```
 >Similarly to the motor groups, if you do not plan on using these extra motor group helper functions, you can delete them. If you need more, you can copy the format in the `helpers.hpp` file and in the `helpers.cpp` file (or directly from the documentation) and write them into the motorControls function with the same format as the other functions.
@@ -141,14 +141,14 @@ liftGroupControls(
 **Final code for our example:**
 ```cpp
 In helpers.hpp:
-    void liftGroupControls(const bool in, const bool out, const float speed);
+    void liftGroupControls(const bool in, const bool out, const double speed);
 
 In helpers.cpp:
-    void liftGroupControls(const bool in, const bool out, const float speed) {
+    void liftGroupControls(const bool in, const bool out, const double speed) {
 
     }
 
-    [Other code]
+    // [Other code]
 
     void motorGroupControls(const struct motorGroupControlOptions& options, const struct motorGroupSpeedOptions& speedOptions) {
         liftGroupControls(
@@ -163,7 +163,7 @@ In helpers.cpp:
 ## Writing a simple program inside our motor group helper function
 Since you've created the helper function, now you need to write code inside it. Look back at your function definition, it should currently look something like
 ```cpp
-void liftGroupControls(const bool up, const bool down, const float speed) {
+void liftGroupControls(const bool up, const bool down, const double speed) {
 
 }
 ```
@@ -188,7 +188,7 @@ if (down) {
 This is almost exactly the same, except now the code is asking about the `down` button and is spinning in the opposite direction (due to it being the negative speed value). Finally, what if it should brake when not being pressed? Under the other two block codes, write `[your motor group's name].brake();`. The `return;` line avoids the braking command unless you're not pressing any button.\
 The final code for our example looks as follows:
 ```cpp
-void liftGroupControls(const bool up, const bool down, const float speed) {
+void liftGroupControls(const bool up, const bool down, const double speed) {
     if (up) {
         liftGroup.move(speed);
         return;
@@ -209,7 +209,7 @@ Now you've written a simple program inside your helper function! But to make it 
 **Final code for our example:**
 ```cpp
 In helpers.cpp:
-void liftGroupControls(const bool up, const bool down, const float speed) {
+void liftGroupControls(const bool up, const bool down, const double speed) {
     if (up) {
         liftGroup.move(speed);
         return;
@@ -269,7 +269,7 @@ void motorGroupControls(const struct motorGroupControlOptions& options, const st
         speedOptions.NA1
     );
 
-    [Other code here]
+    // [Other code here]
 }
 ```
 Change the names of the two parameters from `options.NA1` and `options.NA2` to your newly chosen names. For our example project, it would look as follows:
@@ -281,7 +281,7 @@ void motorControls(const struct motorGroupControlOptions& options, const struct 
         speedOptions.NA1
     );
 
-    [Other code here]
+    // [Other code here]
 }
 ```
 \
@@ -369,7 +369,7 @@ In helpers.cpp:
         speedOptions.NA1
     );
 
-    [Other code here]
+    // [Other code here]
     }
 
 In main.cpp:
@@ -420,7 +420,7 @@ In helpers.cpp:
             speedOptions.liftGroupSpeed
         );
 
-        [Other code]
+        // [Other code]
     }
 ```
 >Because we don't need the status of the button we simply call the struct's member which is named `liftGroupSpeed`.
@@ -462,7 +462,7 @@ In helpers.cpp:
             speedOptions.liftGroupSpeed
         );
 
-        [Other code]
+        // [Other code]
     }
 
 In main.cpp:
