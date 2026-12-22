@@ -180,7 +180,7 @@ if (out) {
     return;
 }
 ```
-This is almost exactly the same, except now the code is asking about the `out` button and is spinning in the opposite direction (due to it being the negative speed value). Finally, what if it should brake when not being pressed? Under the other two block codes, write `[you motor's name].brake();`. The `return;` line avoids the braking command unless you're not pressing any button.\
+This is almost exactly the same, except now the code is asking about the `out` button and is spinning in the opposite direction (due to it being the negative speed value). Finally, what if it should brake when not being pressed? Under the other two code blocks, write `[you motor's name].brake();`. The `return;` line avoids the braking command unless you're not pressing any button.\
 The final code for our example looks as follows:
 ```cpp
 void intakeControls(const bool in, const bool out, const float speed) {
