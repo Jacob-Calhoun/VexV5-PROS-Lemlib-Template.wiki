@@ -19,8 +19,9 @@ In globals.cpp file:
     pros::MotorGroup drivetrainLeft({2,3,5}, pros::v5::MotorGearset::green);
     pros::MotorGroup drivetrainRight({4,9,11}, pros::v5::MotorGearset::green);
 ```
-Though, this won't drive properly. Currently, all your motors have a direction set to forwards in regards to their orientation. This means that when telling motors on your drivetrain to spin forward, they may spin in opposite directions. This issue is solved by making specific ports negative, negative ports flip a motor's direction. By changing which ports are negative based on their orientation, the drivetrain should eventually tell every motor on your drivetrain to move in the same direction when going forwards.
-**1. 4-motor drivetrain with mirrored motors**
+Though, this won't drive properly. Currently, all your motors have a direction set to forwards in regards to their orientation. This means that when telling motors on your drivetrain to spin forward, they may spin in opposite directions. This issue is solved by making specific ports negative, negative ports flip a motor's direction. By changing which ports are negative based on their orientation, the drivetrain should eventually tell every motor on your drivetrain to move in the same direction when going forwards.\
+**Examples:**\
+**1. 4-motor drivetrain**
 ```cpp
 In globals.cpp file:
     pros::MotorGroup drivetrainLeft({4,-8}, pros::v5::MotorGearset::green);
