@@ -160,6 +160,10 @@
 [%collapsible]
 ======
 * link:Functions[Functions page]
+* link:Functions#Function-use[Function uses]
+* link:Functions#Function-returns[Function returns]
+* link:Functions#Function-parameters[Function parameters]
+* link:Functions#Function-overloading[Function overloading]
 ======
 =====
 

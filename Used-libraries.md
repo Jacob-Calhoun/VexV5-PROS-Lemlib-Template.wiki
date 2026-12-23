@@ -1,3 +1,16 @@
+## Motor gear catrdidge library
+The referenced "catridges" are part of a pros class, you will always use one of the following as your catridge:\
+`pros::v5::MotorGears::green`\
+`pros::v5::MotorGears::red`\
+`pros::v5::MotorGears::blue`\
+These will be used in motor and motor group definitions. Note that 55 watt motors are absent, this is because they are considered green.\
+**Examples:**
+```cpp
+pros::Motor intake(1, pros::v5::MotorGears::green);     // Defines a motor with a green cartridge
+pros::MotorGroup lift({3, 4}, pros::v5::MotorGears::blue);     // Defines a motor group with blue cartridges
+pros::Motor claw(14, pros::v5::MotorGears::red);     // Defines a motor with a red cartridge
+```
+
 ## Motor brake modes library
 The referenced "brake modes" are part of a pros class, you will always use one of the following as your brake modes:\
 `pros::E_MOTOR_BRAKE_HOLD`\

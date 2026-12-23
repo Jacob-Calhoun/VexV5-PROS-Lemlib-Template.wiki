@@ -5,7 +5,7 @@ Now let's define some motor groups. Navigate back to `globals.hpp` and find the 
 To start, let's change the motor group's name from `MotorGroup1` to something on your robot, try replacing it with `lift`, `claw`, `intake`, or whatever else is on your robot. Navigate to the `globals.cpp` file and find the line that looks like\
 `pros::MotorGroup MotorGroup1(1, pros::v5::MotorGearset::green);`\
 \
-Change the `MotorGroup1` name to match whatever you wrote in your `globals.hpp`. Then make sure your motor gearset matches the motor cartridge you're using for your motor group.\
+Change the `MotorGroup1` name to match whatever you wrote in your `globals.hpp`. Then make sure your [motor gearset](Used-libraries#motor-gear-catrdidge-library) matches the motor cartridge you're using for your motor group.\
 **Example:**
 ```cpp
 In globals.hpp file:
